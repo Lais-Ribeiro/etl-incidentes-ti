@@ -36,8 +36,8 @@ Fluxo principal:
 
 ## 🗺️ Roadmap
 
-- [ ] Gerar dados fictícios de incidentes.
-- [ ] Validar e tratar a qualidade dos dados.
+- [x] Gerar dados fictícios de incidentes.
+- [x] Validar e tratar a qualidade dos dados.
 - [ ] Padronizar informações utilizando tabelas de referência.
 - [ ] Carregar os dados em um banco SQLite.
 - [ ] Criar Ondicadores e visualizações no Power BI.

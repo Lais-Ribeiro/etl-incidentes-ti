@@ -38,7 +38,7 @@ def gerar_categoria():
 
     return random.choice(lista_categorias)
 
-def gerar_severridade():
+def gerar_severidade():
 
     lista_severidade = [
           "Baixa",
@@ -52,7 +52,7 @@ def gerar_severridade():
     severidade = random.choices(lista_severidade,weights=pesos)
     return severidade[0]
 
-def gerar_resposnsavel():
+def gerar_responsavel():
 
     lista_responsavel = [
           "Maria Silva",
@@ -121,8 +121,8 @@ def gerar_incidente(numero_incidente):
     status = gerar_status()
     data_fechamento = gerar_data_fechamento(data_abertura, status)
     categoria = gerar_categoria()
-    severidade = gerar_severridade()
-    resposnavel = gerar_resposnsavel()
+    severidade = gerar_severidade()
+    resposnavel = gerar_responsavel()
     descricao = gerar_descricao()
     prioridade = gerar_prioridade()
 
