@@ -1,6 +1,7 @@
 from generate_data import gerar_incidentes
 from validate_data import validar_dados_incidente
 from transform_data import transformar_incidente, transformar_incidentes
+from database import conectar_banco, criar_tabela, inserir_incidentes
 
 def separar_validos_invalidos(incidentes):
 
@@ -30,4 +31,18 @@ if __name__ == "__main__":
     print(f'Total de incidentes: {len(totais)}')
     print(f'Total de incidentes Válidos: {len(transformados)}')
     print(f'Total de incidentes Iválidos: {len(invalidos)}')
+
+    # Conectar ao banco
+    conexao, cursor = conectar_banco()
+
+    # Criar tabela
+    criar_tabela(conexao, cursor)
+
+    # Inserir dados
+    inserir_incidentes(conexao, cursor, transformados)
+
+    # Fechar
+    conexao.close()
+
+    print("✅ Dados salvos no banco!")
 
