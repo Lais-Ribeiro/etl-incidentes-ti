@@ -2,24 +2,32 @@ from generate_data import gerar_incidentes
 from validate_data import validar_dados_incidente
 from transform_data import transformar_incidente, transformar_incidentes
 
-# Gera 10 incidentes
-incidentes = gerar_incidentes(10)
+def separar_validos_invalidos(incidentes):
 
-# Separa válidos e inválidos
-validos = [inc for inc in incidentes if validar_dados_incidente(inc)]
-invalidos = [inc for inc in incidentes if not validar_dados_incidente(inc)]
+    incidentes_validos = []
+    incidentes_invalidos = []
 
-# Transforma os válidos
-transformados = transformar_incidentes(validos)
+    for incidente in incidentes:
+        resultado = validar_dados_incidente(incidente)
 
-# Exibe resultados
-print(f"Total gerado: {len(incidentes)}")
-print(f"Total válido: {len(validos)}")
-print(f"Total inválido: {len(invalidos)}")
-print(f"Total transformado: {len(transformados)}\n")
+        if resultado:
+            incidentes_validos.append(incidente)
+        else:
+            incidentes_invalidos.append(incidente)
 
-print("===== INCIDENTES TRANSFORMADOS =====")
-for inc in transformados:
-    for chave, valor in inc.items():
-        print(f"{chave}: {valor}")
-    print("=========================================")
+    return incidentes_validos, incidentes_invalidos
+
+def executar_pipeline(quantidade):
+
+    totais = gerar_incidentes(quantidade)
+    validos, invalidos = separar_validos_invalidos(totais)
+    transformados = transformar_incidentes(validos)
+
+    return transformados, invalidos, totais
+
+if __name__ == "__main__":
+    transformados, invalidos, totais = executar_pipeline(15)
+    print(f'Total de incidentes: {len(totais)}')
+    print(f'Total de incidentes Válidos: {len(transformados)}')
+    print(f'Total de incidentes Iválidos: {len(invalidos)}')
+
