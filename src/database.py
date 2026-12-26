@@ -69,3 +69,11 @@ def inserir_incidentes(conexao, cursor, transformados):
 
         cursor.execute(sql)
     conexao.commit()
+
+def inserir_sistemas(conexao, cursor, tabela_sistemas):
+
+    for sistema, id_sistema in tabela_sistemas.items():
+
+        cursor.execute("INSERT INTO sistemas (sistema, id_sistema) VALUES (?,?)", (sistema, id_sistema))
+
+    conexao.commit()

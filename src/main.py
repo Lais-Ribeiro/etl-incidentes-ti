@@ -1,7 +1,7 @@
 from generate_data import gerar_incidentes
 from validate_data import validar_dados_incidente
-from transform_data import transformar_incidente, transformar_incidentes
-from database import conectar_banco, criar_tabela_incidentes, inserir_incidentes, criar_tabela_sistema
+from transform_data import transformar_incidente, transformar_incidentes, tabela_sistemas
+from database import conectar_banco, criar_tabela_incidentes, inserir_incidentes, criar_tabela_sistema, inserir_sistemas
 import logging
 
 def separar_validos_invalidos(incidentes):
@@ -53,6 +53,7 @@ if __name__ == "__main__":
     criar_tabela_sistema(conexao, cursor)
 
     # Inserir dados na tabela sistema 
+    inserir_sistemas(conexao, cursor, tabela_sistemas)
 
     # Fechar
     conexao.close()
