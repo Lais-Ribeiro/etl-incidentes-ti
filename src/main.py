@@ -1,7 +1,8 @@
 from generate_data import gerar_incidentes
 from validate_data import validar_dados_incidente
 from transform_data import transformar_incidente, transformar_incidentes
-from database import conectar_banco, criar_tabela, inserir_incidentes
+from database import conectar_banco, criar_tabela_incidentes, inserir_incidentes, criar_tabela_sistema
+import logging
 
 def separar_validos_invalidos(incidentes):
 
@@ -27,6 +28,13 @@ def executar_pipeline(quantidade):
     return transformados, invalidos, totais
 
 if __name__ == "__main__":
+
+    logging.basicConfig(
+    filename="pipeline.log",
+    level=logging.WARNING,
+    format="%(asctime)s - %(levelname)s - %(message)s"
+    )
+    
     transformados, invalidos, totais = executar_pipeline(15)
     print(f'Total de incidentes: {len(totais)}')
     print(f'Total de incidentes Válidos: {len(transformados)}')
@@ -35,11 +43,16 @@ if __name__ == "__main__":
     # Conectar ao banco
     conexao, cursor = conectar_banco()
 
-    # Criar tabela
-    criar_tabela(conexao, cursor)
+    # Criar tabela incidentes
+    criar_tabela_incidentes(conexao, cursor)
 
-    # Inserir dados
+    # Inserir dados na tabela incidentes
     inserir_incidentes(conexao, cursor, transformados)
+
+    # Criar tabela sistema
+    criar_tabela_sistema(conexao, cursor)
+
+    # Inserir dados na tabela sistema 
 
     # Fechar
     conexao.close()

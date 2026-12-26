@@ -7,7 +7,7 @@ def conectar_banco():
 
     return conexao, cursor
 
-def criar_tabela(conexao, cursor):
+def criar_tabela_incidentes(conexao, cursor):
     sql_drop = "DROP TABLE IF EXISTS incidentes"  # ← Deleta se existir
     cursor.execute(sql_drop)
 
@@ -26,6 +26,21 @@ def criar_tabela(conexao, cursor):
         tempo_resolucao_dias INTEGER
         )
     """
+    cursor.execute(sql_create)
+    conexao.commit()
+
+def criar_tabela_sistema(conexao, cursor):
+
+    sql_drop = "DROP TABLE IF EXISTS sistemas"
+    cursor.execute(sql_drop)
+
+    sql_create = """
+        CREATE TABLE sistemas (
+        id_sistema INTEGER PRIMARY KEY,
+        sistema TEXT        
+        )
+    """
+
     cursor.execute(sql_create)
     conexao.commit()
 
