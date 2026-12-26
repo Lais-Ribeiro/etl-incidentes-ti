@@ -44,6 +44,20 @@ def criar_tabela_sistema(conexao, cursor):
     cursor.execute(sql_create)
     conexao.commit()
 
+def criar_tabela_categorias(conexao, cursor):
+
+    sql_drop = "DROP TABLE IF EXISTS categorias"
+    cursor.execute(sql_drop)
+
+    sql_create = """
+    CREATE TABLE categorias (
+    id_categoria INTEGER PRIMARY KEY,
+    categoria TEXT    
+    )
+    """
+    cursor.execute(sql_create)
+    conexao.commit()
+
 def inserir_incidentes(conexao, cursor, transformados):
 
     for incidente in transformados:
@@ -75,5 +89,13 @@ def inserir_sistemas(conexao, cursor, tabela_sistemas):
     for sistema, id_sistema in tabela_sistemas.items():
 
         cursor.execute("INSERT INTO sistemas (sistema, id_sistema) VALUES (?,?)", (sistema, id_sistema))
+
+    conexao.commit()
+
+def inserir_categorias(conexao, cursor, tabela_categoria):
+
+    for categoria, id_categoria in tabela_categoria.items():
+
+        cursor.execute("INSERT INTO categorias (categoria, id_categoria) VALUES (?,?)", (categoria, id_categoria))
 
     conexao.commit()
