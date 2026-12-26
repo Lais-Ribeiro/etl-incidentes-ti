@@ -29,30 +29,15 @@ def criar_tabela_incidentes(conexao, cursor):
     cursor.execute(sql_create)
     conexao.commit()
 
-def criar_tabela_sistema(conexao, cursor):
+def criar_dimensao(conexao, cursor, nome_tabela, coluna_nome, coluna_id):
 
-    sql_drop = "DROP TABLE IF EXISTS sistemas"
+    sql_drop = f"DROP TABLE IF EXISTS {nome_tabela}"
     cursor.execute(sql_drop)
 
-    sql_create = """
-        CREATE TABLE sistemas (
-        id_sistema INTEGER PRIMARY KEY,
-        sistema TEXT        
-        )
-    """
-
-    cursor.execute(sql_create)
-    conexao.commit()
-
-def criar_tabela_categorias(conexao, cursor):
-
-    sql_drop = "DROP TABLE IF EXISTS categorias"
-    cursor.execute(sql_drop)
-
-    sql_create = """
-    CREATE TABLE categorias (
-    id_categoria INTEGER PRIMARY KEY,
-    categoria TEXT    
+    sql_create = f"""
+    CREATE TABLE {nome_tabela} (
+    {coluna_id} INTEGER PRIMARY KEY,
+    {coluna_nome} TEXT    
     )
     """
     cursor.execute(sql_create)
@@ -84,18 +69,10 @@ def inserir_incidentes(conexao, cursor, transformados):
         cursor.execute(sql)
     conexao.commit()
 
-def inserir_sistemas(conexao, cursor, tabela_sistemas):
+def inserir_dimensao(conexao, cursor, nome_tabela, coluna_nome, coluna_id, dados):
 
-    for sistema, id_sistema in tabela_sistemas.items():
+    for nome, id_item in dados.items():
 
-        cursor.execute("INSERT INTO sistemas (sistema, id_sistema) VALUES (?,?)", (sistema, id_sistema))
-
-    conexao.commit()
-
-def inserir_categorias(conexao, cursor, tabela_categoria):
-
-    for categoria, id_categoria in tabela_categoria.items():
-
-        cursor.execute("INSERT INTO categorias (categoria, id_categoria) VALUES (?,?)", (categoria, id_categoria))
+        cursor.execute(f"INSERT INTO {nome_tabela} ({coluna_nome}, {coluna_id}) VALUES (?,?)", (nome, id_item))
 
     conexao.commit()
