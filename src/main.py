@@ -2,6 +2,7 @@ from generate_data import gerar_incidentes
 from validate_data import validar_dados_incidente, validacoes
 from transform_data import transformar_incidente, transformar_incidentes, tabela_sistemas, tabela_categoria, tabela_severidade, tabela_prioridade, tabela_responsavel, tabela_status
 from database import conectar_banco, criar_tabela_incidentes, inserir_incidentes, inserir_dimensao, criar_dimensao
+from export_data import exportar_tabela
 import logging
 
 def separar_validos_invalidos(incidentes):
@@ -80,6 +81,11 @@ if __name__ == "__main__":
     criar_dimensao(conexao, cursor, "status", "status", "id_status")
     # Inserir dados na tabela status
     inserir_dimensao(conexao, cursor, "status", "status", "id_status", tabela_status)
+
+    tabelas = ["incidentes", "sistemas", "categorias", "severidades", "prioridades", "responsaveis", "status"]
+
+    for tabela in tabelas:
+        exportar_tabela(cursor, tabela)
 
     # Fechar
     conexao.close()

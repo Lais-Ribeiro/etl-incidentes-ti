@@ -1,0 +1,1001 @@
+﻿id_incidente,data_abertura,id_sistema,id_status,id_categoria,id_severidade,id_responsavel,descricao,id_prioridade,data_fechamento,tempo_resolucao_dias
+INC000001,2026-04-13,2,3,2,4,2,Banco de dados indisponível,1,2026-04-13,0
+INC000002,2026-09-09,2,3,3,1,6,Erro ao processar pagamento,1,2026-09-12,3
+INC000003,2026-02-12,4,3,2,1,4,Banco de dados indisponível,2,2026-02-26,14
+INC000004,2026-07-15,2,3,3,2,4,Banco de dados indisponível,1,2026-07-15,0
+INC000005,2026-06-09,3,3,1,1,1,Usuário não consegue acessar o sistema,2,2026-06-21,12
+INC000006,2026-07-18,1,3,2,2,5,Lentidão no portal de vendas,2,2026-07-20,2
+INC000007,2026-02-16,1,3,1,1,5,Erro ao processar pagamento,2,2026-02-17,1
+INC000008,2026-11-05,2,3,4,1,4,Banco de dados indisponível,1,2026-11-20,15
+INC000009,2026-04-07,1,3,1,3,4,Timeout na API de autenticação,1,2026-04-10,3
+INC000010,2026-03-18,1,3,2,2,1,Usuário não consegue acessar o sistema,1,2026-03-18,0
+INC000011,2026-08-30,2,3,4,1,4,Erro ao processar pagamento,2,2026-09-14,15
+INC000012,2026-03-26,3,3,3,2,4,Timeout na API de autenticação,1,2026-04-01,6
+INC000013,2026-09-09,2,3,1,3,6,Timeout na API de autenticação,1,2026-09-11,2
+INC000014,2026-03-19,1,3,1,4,6,Erro ao processar pagamento,1,2026-03-20,1
+INC000015,2026-06-22,2,3,4,2,4,Banco de dados indisponível,1,2026-06-22,0
+INC000016,2026-03-19,4,3,1,2,1,Banco de dados indisponível,1,2026-03-20,1
+INC000017,2026-01-30,1,3,3,3,2,Erro ao processar pagamento,1,2026-02-01,2
+INC000018,2026-05-15,1,3,3,3,6,Lentidão no portal de vendas,1,2026-05-16,1
+INC000019,2026-08-03,1,3,1,1,3,Timeout na API de autenticação,2,2026-08-14,11
+INC000020,2026-08-30,3,3,3,1,6,Timeout na API de autenticação,1,2026-09-11,12
+INC000021,2026-09-17,1,3,4,2,3,Timeout na API de autenticação,1,2026-09-21,4
+INC000022,2026-07-08,4,3,2,1,1,Timeout na API de autenticação,1,2026-07-09,1
+INC000023,2026-09-20,4,3,2,2,4,Lentidão no portal de vendas,2,2026-09-20,0
+INC000024,2026-05-18,1,3,3,1,1,Timeout na API de autenticação,2,2026-06-01,14
+INC000025,2026-08-30,3,3,4,1,3,Erro ao processar pagamento,2,2026-09-14,15
+INC000026,2026-03-07,1,3,1,1,5,Erro ao processar pagamento,1,2026-03-19,12
+INC000027,2026-02-01,4,3,3,3,6,Usuário não consegue acessar o sistema,1,2026-02-03,2
+INC000028,2025-12-30,2,3,1,2,3,Timeout na API de autenticação,2,2026-01-01,2
+INC000029,2026-04-29,3,3,2,2,3,Usuário não consegue acessar o sistema,1,2026-05-06,7
+INC000030,2026-01-03,2,3,3,1,5,Timeout na API de autenticação,1,2026-01-03,0
+INC000031,2026-02-08,4,3,4,1,6,Usuário não consegue acessar o sistema,1,2026-02-23,15
+INC000032,2026-09-03,3,3,2,4,1,Banco de dados indisponível,2,2026-09-04,1
+INC000033,2026-04-13,2,3,2,3,6,Usuário não consegue acessar o sistema,1,2026-04-13,0
+INC000034,2026-01-05,3,3,3,1,3,Timeout na API de autenticação,1,2026-01-15,10
+INC000035,2026-10-30,3,3,1,2,1,Erro ao processar pagamento,2,2026-10-31,1
+INC000036,2026-02-09,3,3,4,1,6,Timeout na API de autenticação,2,2026-02-10,1
+INC000037,2026-06-27,1,3,4,1,5,Lentidão no portal de vendas,3,2026-07-06,9
+INC000038,2026-04-10,1,3,4,1,3,Usuário não consegue acessar o sistema,1,2026-04-13,3
+INC000039,2026-04-18,2,3,4,3,1,Erro ao processar pagamento,3,2026-04-21,3
+INC000040,2026-09-28,2,3,1,1,6,Erro ao processar pagamento,2,2026-10-09,11
+INC000041,2026-11-22,2,3,4,1,5,Timeout na API de autenticação,1,2026-12-07,15
+INC000042,2026-03-14,1,3,2,1,1,Lentidão no portal de vendas,1,2026-03-29,15
+INC000043,2026-11-25,1,3,2,1,2,Banco de dados indisponível,2,2026-12-07,12
+INC000044,2026-01-03,2,3,2,1,3,Banco de dados indisponível,2,2026-01-07,4
+INC000045,2026-05-02,1,3,3,1,1,Erro ao processar pagamento,3,2026-05-15,13
+INC000046,2026-03-02,3,3,2,2,2,Banco de dados indisponível,2,2026-03-08,6
+INC000047,2026-05-31,4,3,4,1,3,Usuário não consegue acessar o sistema,1,2026-06-03,3
+INC000048,2026-07-24,3,3,3,1,2,Erro ao processar pagamento,1,2026-07-30,6
+INC000049,2026-10-16,4,3,1,2,5,Lentidão no portal de vendas,1,2026-10-23,7
+INC000050,2026-03-30,2,3,1,2,1,Usuário não consegue acessar o sistema,2,2026-04-06,7
+INC000051,2026-06-23,2,3,1,3,5,Lentidão no portal de vendas,1,2026-06-24,1
+INC000052,2026-08-16,2,3,4,2,6,Usuário não consegue acessar o sistema,1,2026-08-23,7
+INC000053,2026-09-01,3,3,1,1,4,Lentidão no portal de vendas,3,2026-09-01,0
+INC000054,2026-09-18,4,3,3,1,2,Timeout na API de autenticação,2,2026-09-30,12
+INC000055,2026-12-18,1,3,2,1,3,Timeout na API de autenticação,3,2026-12-23,5
+INC000056,2026-04-05,2,3,3,2,6,Timeout na API de autenticação,1,2026-04-05,0
+INC000057,2026-01-05,3,3,4,1,4,Banco de dados indisponível,1,2026-01-05,0
+INC000058,2026-02-12,1,3,1,1,4,Usuário não consegue acessar o sistema,1,2026-02-22,10
+INC000059,2026-07-10,2,3,2,2,4,Erro ao processar pagamento,2,2026-07-17,7
+INC000060,2026-02-28,2,3,1,3,6,Timeout na API de autenticação,1,2026-03-02,2
+INC000061,2026-10-03,4,3,1,1,1,Timeout na API de autenticação,2,2026-10-16,13
+INC000062,2026-04-06,1,3,3,1,2,Timeout na API de autenticação,1,2026-04-15,9
+INC000063,2026-12-19,1,1,4,1,1,Lentidão no portal de vendas,2,,
+INC000064,2026-02-13,4,3,4,1,5,Usuário não consegue acessar o sistema,2,2026-02-20,7
+INC000065,2026-11-14,4,3,3,1,6,Banco de dados indisponível,1,2026-11-21,7
+INC000066,2026-05-12,4,3,4,2,6,Lentidão no portal de vendas,1,2026-05-15,3
+INC000067,2026-08-19,3,3,4,1,4,Timeout na API de autenticação,1,2026-08-30,11
+INC000068,2026-06-01,2,3,4,2,6,Timeout na API de autenticação,2,2026-06-03,2
+INC000069,2026-01-04,2,3,4,2,6,Lentidão no portal de vendas,1,2026-01-09,5
+INC000070,2026-06-17,1,3,1,1,5,Erro ao processar pagamento,2,2026-06-22,5
+INC000071,2026-03-25,2,3,4,1,1,Erro ao processar pagamento,2,2026-04-07,13
+INC000072,2026-03-28,2,3,1,4,4,Timeout na API de autenticação,1,2026-03-28,0
+INC000073,2026-10-12,2,3,2,3,3,Lentidão no portal de vendas,1,2026-10-12,0
+INC000074,2026-08-30,2,3,1,2,1,Timeout na API de autenticação,1,2026-09-02,3
+INC000075,2026-12-13,1,4,2,1,2,Erro ao processar pagamento,1,,
+INC000076,2026-08-21,2,3,2,1,2,Banco de dados indisponível,2,2026-08-25,4
+INC000077,2026-07-31,1,3,4,4,2,Timeout na API de autenticação,2,2026-07-31,0
+INC000078,2026-08-07,4,3,2,1,6,Timeout na API de autenticação,2,2026-08-21,14
+INC000079,2026-03-11,2,3,4,1,6,Banco de dados indisponível,1,2026-03-21,10
+INC000080,2026-08-31,1,3,3,1,1,Banco de dados indisponível,1,2026-09-12,12
+INC000081,2026-05-23,1,3,2,3,5,Erro ao processar pagamento,1,2026-05-24,1
+INC000082,2026-03-13,2,3,1,3,3,Timeout na API de autenticação,1,2026-03-13,0
+INC000083,2026-03-22,3,3,2,1,5,Lentidão no portal de vendas,1,2026-04-06,15
+INC000084,2026-09-28,1,3,2,1,4,Timeout na API de autenticação,1,2026-10-07,9
+INC000085,2026-07-23,4,3,3,2,4,Banco de dados indisponível,1,2026-07-27,4
+INC000086,2026-10-07,4,3,1,1,6,Timeout na API de autenticação,2,2026-10-16,9
+INC000087,2026-03-22,2,3,2,1,5,Lentidão no portal de vendas,3,2026-03-27,5
+INC000088,2026-01-10,4,3,4,3,3,Erro ao processar pagamento,2,2026-01-13,3
+INC000089,2026-08-04,3,3,2,1,1,Lentidão no portal de vendas,1,2026-08-05,1
+INC000090,2026-08-08,3,3,2,1,3,Usuário não consegue acessar o sistema,1,2026-08-09,1
+INC000091,2026-02-03,4,3,3,1,3,Banco de dados indisponível,3,2026-02-06,3
+INC000092,2026-02-03,4,3,3,2,3,Banco de dados indisponível,2,2026-02-05,2
+INC000093,2026-01-01,3,3,3,1,6,Banco de dados indisponível,1,2026-01-08,7
+INC000094,2026-01-01,2,3,1,1,1,Erro ao processar pagamento,1,2026-01-14,13
+INC000095,2026-01-29,1,3,3,1,5,Usuário não consegue acessar o sistema,1,2026-02-07,9
+INC000096,2026-02-18,2,3,4,1,6,Timeout na API de autenticação,3,2026-02-18,0
+INC000097,2026-01-24,2,3,3,3,2,Erro ao processar pagamento,1,2026-01-27,3
+INC000098,2026-04-29,1,3,3,4,6,Lentidão no portal de vendas,1,2026-04-30,1
+INC000099,2026-04-05,4,3,3,1,2,Lentidão no portal de vendas,1,2026-04-06,1
+INC000100,2026-03-31,4,3,3,2,1,Usuário não consegue acessar o sistema,1,2026-04-04,4
+INC000101,2026-03-07,3,3,2,3,3,Banco de dados indisponível,1,2026-03-09,2
+INC000102,2026-02-02,1,3,2,1,5,Banco de dados indisponível,2,2026-02-06,4
+INC000103,2026-06-19,2,3,2,1,2,Erro ao processar pagamento,1,2026-06-28,9
+INC000104,2026-01-05,3,3,1,1,5,Usuário não consegue acessar o sistema,1,2026-01-13,8
+INC000105,2026-01-09,2,3,1,2,4,Lentidão no portal de vendas,1,2026-01-14,5
+INC000106,2026-08-29,4,3,4,2,1,Lentidão no portal de vendas,1,2026-09-01,3
+INC000107,2026-06-27,4,3,4,2,1,Banco de dados indisponível,1,2026-06-27,0
+INC000108,2026-08-01,3,3,4,2,6,Usuário não consegue acessar o sistema,2,2026-08-03,2
+INC000109,2026-08-16,4,3,4,1,5,Lentidão no portal de vendas,1,2026-08-26,10
+INC000110,2026-04-11,3,3,4,1,3,Usuário não consegue acessar o sistema,1,2026-04-15,4
+INC000111,2026-10-13,4,3,1,3,3,Banco de dados indisponível,1,2026-10-15,2
+INC000112,2026-03-24,2,3,1,1,1,Timeout na API de autenticação,1,2026-03-28,4
+INC000113,2026-07-11,4,3,1,1,5,Usuário não consegue acessar o sistema,3,2026-07-11,0
+INC000114,2026-09-02,4,3,1,2,3,Timeout na API de autenticação,2,2026-09-02,0
+INC000115,2026-03-06,2,3,3,4,3,Erro ao processar pagamento,2,2026-03-07,1
+INC000116,2026-09-19,4,3,1,3,6,Banco de dados indisponível,1,2026-09-22,3
+INC000117,2026-08-12,1,3,2,2,4,Banco de dados indisponível,2,2026-08-15,3
+INC000118,2026-11-20,1,3,4,2,6,Lentidão no portal de vendas,1,2026-11-21,1
+INC000119,2026-11-12,4,3,1,1,4,Erro ao processar pagamento,1,2026-11-20,8
+INC000120,2026-02-12,1,3,3,1,1,Banco de dados indisponível,3,2026-02-24,12
+INC000121,2025-12-31,2,3,1,1,2,Erro ao processar pagamento,1,2026-01-07,7
+INC000122,2026-08-11,4,3,4,2,6,Erro ao processar pagamento,1,2026-08-12,1
+INC000123,2026-01-16,2,3,2,1,2,Usuário não consegue acessar o sistema,2,2026-01-31,15
+INC000124,2026-05-21,2,3,4,2,6,Banco de dados indisponível,1,2026-05-22,1
+INC000125,2026-11-14,4,3,2,2,3,Lentidão no portal de vendas,1,2026-11-14,0
+INC000126,2026-04-08,3,3,4,1,1,Banco de dados indisponível,1,2026-04-22,14
+INC000127,2026-02-12,4,3,1,1,1,Lentidão no portal de vendas,3,2026-02-24,12
+INC000128,2026-11-26,4,3,2,2,2,Usuário não consegue acessar o sistema,1,2026-11-27,1
+INC000129,2026-02-03,4,3,4,1,6,Lentidão no portal de vendas,1,2026-02-03,0
+INC000130,2026-05-06,4,3,1,2,4,Lentidão no portal de vendas,1,2026-05-13,7
+INC000131,2026-07-03,3,3,2,1,3,Banco de dados indisponível,1,2026-07-11,8
+INC000132,2026-01-31,2,3,3,2,5,Banco de dados indisponível,1,2026-02-03,3
+INC000133,2026-08-07,2,3,2,1,5,Timeout na API de autenticação,1,2026-08-11,4
+INC000134,2025-12-28,1,3,1,3,4,Erro ao processar pagamento,1,2025-12-30,2
+INC000135,2026-02-11,2,3,3,1,1,Timeout na API de autenticação,1,2026-02-24,13
+INC000136,2026-07-19,4,3,1,2,6,Timeout na API de autenticação,1,2026-07-20,1
+INC000137,2026-11-20,1,3,4,1,5,Usuário não consegue acessar o sistema,1,2026-11-20,0
+INC000138,2026-10-28,3,3,3,1,3,Banco de dados indisponível,2,2026-11-03,6
+INC000139,2025-12-29,2,3,3,2,3,Timeout na API de autenticação,1,2025-12-29,0
+INC000140,2026-02-14,3,3,4,4,4,Timeout na API de autenticação,3,2026-02-15,1
+INC000141,2026-07-25,4,3,4,1,3,Usuário não consegue acessar o sistema,2,2026-07-26,1
+INC000142,2026-03-28,1,3,2,1,2,Usuário não consegue acessar o sistema,1,2026-04-07,10
+INC000143,2026-05-29,1,3,3,1,6,Timeout na API de autenticação,2,2026-06-06,8
+INC000144,2026-01-19,3,3,1,1,1,Timeout na API de autenticação,1,2026-01-28,9
+INC000145,2026-06-21,4,3,2,3,3,Banco de dados indisponível,3,2026-06-21,0
+INC000146,2026-08-26,3,3,4,2,5,Erro ao processar pagamento,2,2026-08-30,4
+INC000147,2026-04-14,2,3,2,2,5,Timeout na API de autenticação,2,2026-04-14,0
+INC000148,2026-06-06,1,3,3,2,5,Timeout na API de autenticação,2,2026-06-09,3
+INC000149,2026-10-30,2,3,1,3,4,Erro ao processar pagamento,1,2026-11-01,2
+INC000150,2026-02-01,1,3,3,1,1,Usuário não consegue acessar o sistema,2,2026-02-02,1
+INC000151,2026-07-21,4,3,1,1,4,Lentidão no portal de vendas,2,2026-08-02,12
+INC000152,2026-01-31,3,3,1,3,2,Banco de dados indisponível,1,2026-02-03,3
+INC000153,2026-11-20,1,3,4,2,5,Erro ao processar pagamento,2,2026-11-22,2
+INC000154,2026-10-16,2,3,1,2,5,Erro ao processar pagamento,2,2026-10-18,2
+INC000155,2026-03-15,2,3,3,4,6,Lentidão no portal de vendas,2,2026-03-15,0
+INC000156,2026-01-14,1,3,2,2,3,Usuário não consegue acessar o sistema,2,2026-01-14,0
+INC000157,2026-05-18,2,3,1,3,5,Usuário não consegue acessar o sistema,1,2026-05-18,0
+INC000158,2026-11-10,4,3,2,1,3,Usuário não consegue acessar o sistema,1,2026-11-22,12
+INC000159,2026-04-26,1,3,4,1,1,Usuário não consegue acessar o sistema,3,2026-05-11,15
+INC000160,2026-11-03,4,3,4,3,6,Timeout na API de autenticação,2,2026-11-06,3
+INC000161,2026-12-09,2,3,2,2,1,Usuário não consegue acessar o sistema,2,2026-12-15,6
+INC000162,2026-07-07,3,3,2,1,3,Usuário não consegue acessar o sistema,1,2026-07-19,12
+INC000163,2026-12-10,3,2,4,1,5,Lentidão no portal de vendas,1,,
+INC000164,2026-10-20,3,3,2,1,5,Usuário não consegue acessar o sistema,1,2026-10-25,5
+INC000165,2026-03-17,3,3,1,3,1,Banco de dados indisponível,2,2026-03-20,3
+INC000166,2026-01-10,2,3,4,2,4,Erro ao processar pagamento,1,2026-01-12,2
+INC000167,2026-12-26,4,3,1,2,3,Usuário não consegue acessar o sistema,1,2026-12-26,0
+INC000168,2026-01-09,3,3,4,2,2,Banco de dados indisponível,1,2026-01-14,5
+INC000169,2026-08-10,2,3,1,4,6,Timeout na API de autenticação,1,2026-08-10,0
+INC000170,2026-12-25,2,3,2,1,1,Lentidão no portal de vendas,1,2026-12-25,0
+INC000171,2026-04-21,1,3,4,1,5,Erro ao processar pagamento,1,2026-05-05,14
+INC000172,2026-03-13,3,3,4,1,6,Usuário não consegue acessar o sistema,1,2026-03-21,8
+INC000173,2026-01-15,1,3,4,1,5,Usuário não consegue acessar o sistema,2,2026-01-16,1
+INC000174,2026-07-31,2,3,4,1,1,Timeout na API de autenticação,1,2026-08-01,1
+INC000175,2026-02-16,2,3,2,4,1,Timeout na API de autenticação,2,2026-02-16,0
+INC000176,2026-01-22,1,3,3,2,4,Usuário não consegue acessar o sistema,3,2026-01-23,1
+INC000177,2026-01-30,4,3,1,1,6,Usuário não consegue acessar o sistema,1,2026-02-06,7
+INC000178,2026-08-01,4,3,2,2,1,Erro ao processar pagamento,2,2026-08-02,1
+INC000179,2026-09-17,2,3,2,2,3,Usuário não consegue acessar o sistema,1,2026-09-23,6
+INC000180,2026-02-28,2,3,4,2,5,Banco de dados indisponível,1,2026-03-01,1
+INC000181,2026-11-07,2,3,2,1,1,Banco de dados indisponível,3,2026-11-19,12
+INC000182,2026-09-24,1,3,2,2,6,Banco de dados indisponível,2,2026-09-29,5
+INC000183,2026-03-02,3,3,3,1,3,Banco de dados indisponível,3,2026-03-17,15
+INC000184,2026-05-13,3,3,4,4,6,Usuário não consegue acessar o sistema,1,2026-05-13,0
+INC000185,2026-09-03,3,3,3,1,2,Lentidão no portal de vendas,2,2026-09-07,4
+INC000186,2026-05-19,4,3,2,4,3,Banco de dados indisponível,2,2026-05-19,0
+INC000187,2026-07-20,4,3,1,1,5,Erro ao processar pagamento,1,2026-08-02,13
+INC000188,2026-05-30,2,3,3,1,1,Lentidão no portal de vendas,1,2026-06-10,11
+INC000189,2026-04-28,4,3,4,1,1,Usuário não consegue acessar o sistema,3,2026-05-12,14
+INC000190,2026-06-14,1,3,2,1,6,Timeout na API de autenticação,1,2026-06-19,5
+INC000191,2026-04-16,3,3,2,2,6,Banco de dados indisponível,1,2026-04-18,2
+INC000192,2026-08-30,1,3,4,1,5,Usuário não consegue acessar o sistema,1,2026-09-14,15
+INC000193,2026-06-09,4,3,4,1,4,Lentidão no portal de vendas,2,2026-06-10,1
+INC000194,2025-12-28,4,3,4,1,5,Timeout na API de autenticação,2,2026-01-06,9
+INC000195,2026-02-26,1,3,3,1,3,Timeout na API de autenticação,2,2026-03-07,9
+INC000196,2026-05-26,1,3,3,3,3,Lentidão no portal de vendas,2,2026-05-29,3
+INC000197,2026-01-20,4,3,3,3,2,Banco de dados indisponível,3,2026-01-23,3
+INC000198,2026-03-04,3,3,2,2,3,Lentidão no portal de vendas,1,2026-03-06,2
+INC000199,2026-05-17,3,3,3,1,6,Banco de dados indisponível,2,2026-05-24,7
+INC000200,2026-09-20,2,3,3,4,4,Timeout na API de autenticação,1,2026-09-21,1
+INC000201,2026-07-25,4,3,1,1,2,Erro ao processar pagamento,1,2026-08-03,9
+INC000202,2026-03-28,3,3,2,1,6,Lentidão no portal de vendas,1,2026-03-28,0
+INC000203,2026-01-11,3,3,4,2,5,Banco de dados indisponível,3,2026-01-17,6
+INC000204,2026-01-13,2,3,3,2,4,Usuário não consegue acessar o sistema,1,2026-01-19,6
+INC000205,2026-08-24,3,3,3,2,6,Usuário não consegue acessar o sistema,1,2026-08-25,1
+INC000206,2026-11-10,1,3,1,1,6,Lentidão no portal de vendas,2,2026-11-22,12
+INC000207,2026-03-05,4,3,3,3,6,Erro ao processar pagamento,2,2026-03-06,1
+INC000208,2026-01-15,2,3,4,1,4,Timeout na API de autenticação,1,2026-01-20,5
+INC000209,2026-09-18,3,3,4,3,2,Usuário não consegue acessar o sistema,1,2026-09-21,3
+INC000210,2026-01-14,2,3,3,3,2,Banco de dados indisponível,1,2026-01-16,2
+INC000211,2026-06-20,4,3,3,1,4,Erro ao processar pagamento,1,2026-07-03,13
+INC000212,2026-01-02,1,3,3,4,5,Timeout na API de autenticação,1,2026-01-03,1
+INC000213,2026-03-30,3,3,1,3,6,Erro ao processar pagamento,2,2026-03-30,0
+INC000214,2026-09-05,4,3,4,1,5,Banco de dados indisponível,3,2026-09-17,12
+INC000215,2026-07-20,1,3,1,2,1,Erro ao processar pagamento,1,2026-07-25,5
+INC000216,2026-07-26,2,3,3,1,4,Timeout na API de autenticação,2,2026-08-05,10
+INC000217,2026-11-23,2,3,2,1,1,Usuário não consegue acessar o sistema,2,2026-11-30,7
+INC000218,2026-03-17,1,3,4,1,5,Timeout na API de autenticação,2,2026-03-26,9
+INC000219,2026-04-05,3,3,1,3,3,Timeout na API de autenticação,3,2026-04-05,0
+INC000220,2026-07-22,2,3,4,2,5,Erro ao processar pagamento,1,2026-07-22,0
+INC000221,2026-06-06,1,3,2,1,3,Usuário não consegue acessar o sistema,1,2026-06-20,14
+INC000222,2026-11-09,4,3,3,2,3,Banco de dados indisponível,1,2026-11-12,3
+INC000223,2026-05-31,3,3,1,3,2,Usuário não consegue acessar o sistema,1,2026-06-03,3
+INC000224,2026-04-06,2,3,2,1,6,Erro ao processar pagamento,1,2026-04-15,9
+INC000225,2026-12-23,2,1,2,2,2,Banco de dados indisponível,2,,
+INC000226,2026-03-10,2,3,1,3,4,Banco de dados indisponível,1,2026-03-10,0
+INC000227,2026-01-29,1,3,3,2,2,Lentidão no portal de vendas,2,2026-02-02,4
+INC000228,2026-05-11,2,3,2,2,3,Timeout na API de autenticação,2,2026-05-13,2
+INC000229,2026-08-19,4,3,3,3,2,Timeout na API de autenticação,1,2026-08-20,1
+INC000230,2026-07-01,2,3,3,1,4,Usuário não consegue acessar o sistema,1,2026-07-02,1
+INC000231,2026-06-30,1,3,4,4,3,Lentidão no portal de vendas,1,2026-06-30,0
+INC000232,2026-05-27,1,3,4,1,2,Erro ao processar pagamento,1,2026-06-08,12
+INC000233,2026-01-24,3,3,3,3,1,Banco de dados indisponível,1,2026-01-25,1
+INC000234,2026-04-05,3,3,4,2,2,Timeout na API de autenticação,2,2026-04-06,1
+INC000235,2026-11-26,3,3,3,1,3,Lentidão no portal de vendas,2,2026-12-05,9
+INC000236,2026-08-08,3,3,3,1,6,Usuário não consegue acessar o sistema,1,2026-08-16,8
+INC000237,2026-05-24,2,3,3,1,6,Lentidão no portal de vendas,3,2026-05-24,0
+INC000238,2026-07-11,4,3,2,2,5,Banco de dados indisponível,3,2026-07-18,7
+INC000239,2026-05-15,3,3,2,3,5,Banco de dados indisponível,2,2026-05-18,3
+INC000240,2026-10-31,3,3,2,2,5,Usuário não consegue acessar o sistema,1,2026-11-05,5
+INC000241,2026-02-23,3,3,1,1,5,Lentidão no portal de vendas,3,2026-03-04,9
+INC000242,2026-01-01,1,3,4,3,6,Erro ao processar pagamento,3,2026-01-04,3
+INC000243,2026-10-21,3,3,4,2,3,Erro ao processar pagamento,1,2026-10-28,7
+INC000244,2026-07-20,1,3,2,2,3,Erro ao processar pagamento,3,2026-07-21,1
+INC000245,2026-08-09,4,3,4,3,2,Usuário não consegue acessar o sistema,1,2026-08-09,0
+INC000246,2026-03-29,4,3,3,3,2,Erro ao processar pagamento,3,2026-03-30,1
+INC000247,2026-08-21,1,3,1,2,4,Lentidão no portal de vendas,1,2026-08-22,1
+INC000248,2026-03-07,2,3,4,1,2,Lentidão no portal de vendas,2,2026-03-17,10
+INC000249,2026-05-13,4,3,2,3,4,Timeout na API de autenticação,2,2026-05-14,1
+INC000250,2026-11-24,1,3,1,2,2,Erro ao processar pagamento,1,2026-11-24,0
+INC000251,2026-07-16,1,3,3,4,3,Usuário não consegue acessar o sistema,1,2026-07-17,1
+INC000252,2026-02-09,4,3,3,2,4,Banco de dados indisponível,2,2026-02-15,6
+INC000253,2026-07-27,3,3,2,2,5,Erro ao processar pagamento,3,2026-07-30,3
+INC000254,2026-05-13,1,3,1,1,6,Banco de dados indisponível,1,2026-05-16,3
+INC000255,2026-01-09,2,3,2,1,1,Lentidão no portal de vendas,2,2026-01-14,5
+INC000256,2026-06-29,1,3,1,1,5,Lentidão no portal de vendas,2,2026-06-29,0
+INC000257,2026-11-09,3,3,3,1,1,Erro ao processar pagamento,2,2026-11-21,12
+INC000258,2026-08-23,2,3,4,2,2,Usuário não consegue acessar o sistema,1,2026-08-26,3
+INC000259,2026-11-17,2,3,4,2,6,Erro ao processar pagamento,2,2026-11-24,7
+INC000260,2026-12-03,3,1,2,3,1,Banco de dados indisponível,1,,
+INC000261,2026-08-22,4,3,2,1,6,Usuário não consegue acessar o sistema,1,2026-08-22,0
+INC000262,2026-01-04,4,3,2,1,3,Erro ao processar pagamento,2,2026-01-18,14
+INC000263,2026-08-27,3,3,1,2,4,Usuário não consegue acessar o sistema,3,2026-08-29,2
+INC000264,2026-06-11,1,3,2,4,5,Lentidão no portal de vendas,1,2026-06-11,0
+INC000265,2026-05-24,4,3,1,4,2,Erro ao processar pagamento,2,2026-05-25,1
+INC000266,2026-05-10,1,3,3,3,3,Timeout na API de autenticação,1,2026-05-11,1
+INC000267,2026-02-12,1,3,3,1,1,Usuário não consegue acessar o sistema,2,2026-02-17,5
+INC000268,2026-08-17,4,3,2,2,5,Lentidão no portal de vendas,1,2026-08-19,2
+INC000269,2026-02-22,1,3,1,3,6,Lentidão no portal de vendas,2,2026-02-24,2
+INC000270,2026-05-30,3,3,1,3,1,Erro ao processar pagamento,2,2026-05-31,1
+INC000271,2026-04-20,1,3,3,2,1,Erro ao processar pagamento,2,2026-04-21,1
+INC000272,2026-02-13,2,3,4,1,4,Usuário não consegue acessar o sistema,2,2026-02-14,1
+INC000273,2026-04-25,3,3,2,1,3,Lentidão no portal de vendas,2,2026-04-28,3
+INC000274,2026-05-27,4,3,4,3,5,Banco de dados indisponível,2,2026-05-28,1
+INC000275,2026-10-02,3,3,3,1,3,Lentidão no portal de vendas,2,2026-10-05,3
+INC000276,2026-02-09,4,3,4,1,1,Erro ao processar pagamento,1,2026-02-22,13
+INC000277,2026-09-01,4,3,4,2,2,Timeout na API de autenticação,1,2026-09-04,3
+INC000278,2026-04-16,3,3,2,1,4,Banco de dados indisponível,1,2026-04-21,5
+INC000279,2026-10-25,3,3,4,2,1,Timeout na API de autenticação,1,2026-10-28,3
+INC000280,2026-07-12,3,3,1,1,6,Usuário não consegue acessar o sistema,2,2026-07-13,1
+INC000281,2026-08-13,4,3,1,1,6,Lentidão no portal de vendas,1,2026-08-17,4
+INC000282,2026-10-14,1,3,1,2,5,Lentidão no portal de vendas,1,2026-10-16,2
+INC000283,2026-04-17,1,3,4,2,3,Erro ao processar pagamento,2,2026-04-23,6
+INC000284,2026-04-26,3,3,2,1,1,Erro ao processar pagamento,2,2026-05-06,10
+INC000285,2026-07-25,1,3,1,4,3,Banco de dados indisponível,1,2026-07-26,1
+INC000286,2026-02-11,1,3,2,1,4,Timeout na API de autenticação,1,2026-02-25,14
+INC000287,2026-01-27,3,3,2,2,5,Usuário não consegue acessar o sistema,3,2026-01-29,2
+INC000288,2026-12-16,1,3,2,1,2,Banco de dados indisponível,2,2026-12-23,7
+INC000289,2026-03-29,1,3,4,3,6,Banco de dados indisponível,1,2026-03-30,1
+INC000290,2026-08-21,1,3,3,2,4,Usuário não consegue acessar o sistema,2,2026-08-21,0
+INC000291,2026-07-31,1,3,1,1,6,Banco de dados indisponível,1,2026-08-09,9
+INC000292,2026-06-26,3,3,2,2,6,Timeout na API de autenticação,1,2026-07-01,5
+INC000293,2026-05-02,4,3,1,4,4,Timeout na API de autenticação,3,2026-05-03,1
+INC000294,2026-05-29,3,3,2,1,1,Erro ao processar pagamento,2,2026-06-04,6
+INC000295,2026-08-04,2,3,3,1,3,Timeout na API de autenticação,1,2026-08-04,0
+INC000296,2026-09-08,4,3,2,1,1,Lentidão no portal de vendas,1,2026-09-12,4
+INC000297,2026-05-22,2,3,2,3,4,Usuário não consegue acessar o sistema,2,2026-05-23,1
+INC000298,2026-03-17,3,3,4,1,3,Banco de dados indisponível,1,2026-03-22,5
+INC000299,2026-12-15,1,3,1,2,3,Erro ao processar pagamento,2,2026-12-16,1
+INC000300,2026-10-14,2,3,3,1,6,Timeout na API de autenticação,2,2026-10-17,3
+INC000301,2026-09-18,4,3,3,1,2,Erro ao processar pagamento,1,2026-09-22,4
+INC000302,2026-11-28,4,3,3,1,5,Usuário não consegue acessar o sistema,2,2026-11-28,0
+INC000303,2026-05-24,4,3,4,1,3,Erro ao processar pagamento,2,2026-06-02,9
+INC000304,2026-06-03,4,3,2,1,5,Usuário não consegue acessar o sistema,1,2026-06-09,6
+INC000305,2026-08-25,4,3,2,2,2,Banco de dados indisponível,3,2026-08-27,2
+INC000306,2026-02-02,1,3,2,1,4,Banco de dados indisponível,1,2026-02-14,12
+INC000307,2026-06-11,3,3,4,1,1,Timeout na API de autenticação,1,2026-06-13,2
+INC000308,2026-03-19,2,3,2,2,5,Banco de dados indisponível,1,2026-03-21,2
+INC000309,2026-10-20,2,3,3,3,5,Usuário não consegue acessar o sistema,1,2026-10-22,2
+INC000310,2026-12-20,2,3,3,2,4,Banco de dados indisponível,1,2026-12-26,6
+INC000311,2026-02-16,4,3,2,2,1,Banco de dados indisponível,3,2026-02-23,7
+INC000312,2026-10-21,4,3,3,1,1,Timeout na API de autenticação,1,2026-10-30,9
+INC000313,2026-06-20,1,3,2,1,2,Erro ao processar pagamento,2,2026-06-26,6
+INC000314,2026-12-23,2,3,1,1,2,Usuário não consegue acessar o sistema,1,2026-12-26,3
+INC000315,2026-01-13,3,3,2,2,1,Lentidão no portal de vendas,1,2026-01-20,7
+INC000316,2026-08-07,2,3,2,1,6,Timeout na API de autenticação,2,2026-08-12,5
+INC000317,2026-08-09,4,3,2,1,3,Lentidão no portal de vendas,1,2026-08-17,8
+INC000318,2026-04-30,4,3,2,2,5,Usuário não consegue acessar o sistema,3,2026-05-04,4
+INC000319,2026-05-29,2,3,2,3,5,Timeout na API de autenticação,1,2026-05-30,1
+INC000320,2026-01-04,3,3,2,1,2,Erro ao processar pagamento,1,2026-01-13,9
+INC000321,2026-03-02,3,3,2,1,1,Lentidão no portal de vendas,1,2026-03-03,1
+INC000322,2026-06-22,4,3,4,3,2,Lentidão no portal de vendas,1,2026-06-23,1
+INC000323,2025-12-30,2,3,1,3,5,Timeout na API de autenticação,1,2025-12-31,1
+INC000324,2026-06-05,4,3,3,1,1,Lentidão no portal de vendas,1,2026-06-07,2
+INC000325,2026-02-17,4,3,1,1,6,Erro ao processar pagamento,1,2026-02-18,1
+INC000326,2026-11-21,2,3,2,2,2,Usuário não consegue acessar o sistema,1,2026-11-21,0
+INC000327,2026-07-14,3,3,2,1,1,Timeout na API de autenticação,1,2026-07-18,4
+INC000328,2026-06-27,3,3,4,1,1,Erro ao processar pagamento,1,2026-07-08,11
+INC000329,2026-05-27,2,3,2,1,5,Usuário não consegue acessar o sistema,3,2026-06-03,7
+INC000330,2026-12-23,1,3,1,1,4,Lentidão no portal de vendas,1,2026-12-25,2
+INC000331,2026-04-03,3,3,2,2,5,Banco de dados indisponível,1,2026-04-08,5
+INC000332,2026-03-04,1,3,3,3,5,Banco de dados indisponível,2,2026-03-05,1
+INC000333,2026-12-22,1,1,2,1,3,Usuário não consegue acessar o sistema,1,,
+INC000334,2026-06-03,2,3,1,1,3,Timeout na API de autenticação,1,2026-06-12,9
+INC000335,2026-07-03,1,3,4,2,2,Lentidão no portal de vendas,2,2026-07-07,4
+INC000336,2026-08-14,1,3,4,2,2,Lentidão no portal de vendas,1,2026-08-16,2
+INC000337,2026-01-23,3,3,2,1,4,Usuário não consegue acessar o sistema,2,2026-01-27,4
+INC000338,2026-08-26,2,3,2,1,3,Timeout na API de autenticação,1,2026-09-06,11
+INC000339,2026-11-16,2,3,2,1,2,Timeout na API de autenticação,2,2026-11-29,13
+INC000340,2026-12-19,2,1,3,2,5,Usuário não consegue acessar o sistema,1,,
+INC000341,2026-08-28,4,3,4,3,6,Timeout na API de autenticação,2,2026-08-28,0
+INC000342,2026-08-21,3,3,4,2,2,Banco de dados indisponível,1,2026-08-22,1
+INC000343,2026-08-22,4,3,3,2,5,Usuário não consegue acessar o sistema,1,2026-08-23,1
+INC000344,2026-08-09,3,3,2,2,1,Lentidão no portal de vendas,1,2026-08-12,3
+INC000345,2026-05-27,2,3,3,1,2,Usuário não consegue acessar o sistema,2,2026-06-09,13
+INC000346,2026-09-01,2,3,1,3,5,Usuário não consegue acessar o sistema,1,2026-09-04,3
+INC000347,2026-06-04,1,3,3,1,5,Lentidão no portal de vendas,1,2026-06-17,13
+INC000348,2026-07-21,2,3,1,1,3,Timeout na API de autenticação,1,2026-08-05,15
+INC000349,2026-06-06,1,3,4,1,3,Timeout na API de autenticação,2,2026-06-12,6
+INC000350,2026-12-25,2,3,3,2,5,Lentidão no portal de vendas,1,2026-12-26,1
+INC000351,2026-11-23,3,3,4,2,1,Timeout na API de autenticação,1,2026-11-25,2
+INC000352,2026-01-20,4,3,2,1,3,Timeout na API de autenticação,1,2026-01-22,2
+INC000353,2026-08-23,3,3,3,1,6,Banco de dados indisponível,3,2026-09-01,9
+INC000354,2026-02-27,3,3,3,2,2,Erro ao processar pagamento,3,2026-03-04,5
+INC000355,2026-11-15,3,3,4,2,2,Usuário não consegue acessar o sistema,2,2026-11-19,4
+INC000356,2026-03-12,1,3,4,3,6,Erro ao processar pagamento,1,2026-03-13,1
+INC000357,2026-07-22,2,3,3,3,5,Lentidão no portal de vendas,2,2026-07-25,3
+INC000358,2026-02-13,3,3,2,3,4,Erro ao processar pagamento,1,2026-02-13,0
+INC000359,2026-12-06,4,3,4,1,4,Usuário não consegue acessar o sistema,2,2026-12-07,1
+INC000360,2026-06-25,1,3,4,2,1,Banco de dados indisponível,1,2026-06-29,4
+INC000361,2026-04-09,2,3,1,1,1,Banco de dados indisponível,3,2026-04-10,1
+INC000362,2026-05-09,1,3,3,2,3,Timeout na API de autenticação,1,2026-05-11,2
+INC000363,2026-01-18,3,3,4,1,1,Banco de dados indisponível,1,2026-01-30,12
+INC000364,2026-09-02,1,3,2,4,4,Timeout na API de autenticação,2,2026-09-02,0
+INC000365,2026-09-24,4,3,1,1,3,Lentidão no portal de vendas,2,2026-09-26,2
+INC000366,2026-01-09,2,3,2,1,5,Timeout na API de autenticação,1,2026-01-16,7
+INC000367,2026-09-05,2,3,3,1,3,Lentidão no portal de vendas,1,2026-09-11,6
+INC000368,2026-04-03,2,3,4,1,6,Timeout na API de autenticação,1,2026-04-14,11
+INC000369,2026-01-26,2,3,2,3,6,Banco de dados indisponível,2,2026-01-26,0
+INC000370,2026-03-22,3,3,3,2,6,Banco de dados indisponível,3,2026-03-26,4
+INC000371,2026-06-14,2,3,1,3,6,Timeout na API de autenticação,1,2026-06-16,2
+INC000372,2026-10-15,2,3,1,2,5,Timeout na API de autenticação,2,2026-10-22,7
+INC000373,2026-01-19,4,3,1,1,5,Timeout na API de autenticação,1,2026-01-24,5
+INC000374,2026-11-26,1,3,1,2,2,Banco de dados indisponível,1,2026-12-02,6
+INC000375,2026-10-01,2,3,3,1,3,Banco de dados indisponível,1,2026-10-06,5
+INC000376,2026-04-28,1,3,3,1,3,Timeout na API de autenticação,1,2026-05-08,10
+INC000377,2026-02-08,4,3,2,4,4,Timeout na API de autenticação,1,2026-02-09,1
+INC000378,2026-09-25,2,3,3,1,4,Timeout na API de autenticação,3,2026-10-07,12
+INC000379,2026-02-16,4,3,3,2,5,Banco de dados indisponível,1,2026-02-21,5
+INC000380,2026-06-26,4,3,1,3,5,Erro ao processar pagamento,2,2026-06-26,0
+INC000381,2026-03-24,1,3,1,2,6,Usuário não consegue acessar o sistema,2,2026-03-24,0
+INC000382,2026-11-27,4,4,3,1,5,Banco de dados indisponível,2,,
+INC000383,2026-04-30,3,3,4,1,1,Usuário não consegue acessar o sistema,3,2026-05-03,3
+INC000384,2026-03-28,2,3,1,2,1,Timeout na API de autenticação,1,2026-03-28,0
+INC000385,2026-01-10,3,3,1,1,3,Erro ao processar pagamento,1,2026-01-23,13
+INC000386,2026-07-06,2,3,3,1,6,Usuário não consegue acessar o sistema,1,2026-07-06,0
+INC000387,2026-12-23,3,2,1,1,5,Banco de dados indisponível,2,,
+INC000388,2026-10-21,4,3,1,1,4,Banco de dados indisponível,1,2026-10-25,4
+INC000389,2026-03-09,2,3,4,1,4,Timeout na API de autenticação,1,2026-03-14,5
+INC000390,2026-01-17,1,3,4,1,6,Erro ao processar pagamento,3,2026-01-27,10
+INC000391,2026-04-27,4,3,4,1,3,Usuário não consegue acessar o sistema,2,2026-05-04,7
+INC000392,2026-11-07,3,3,4,1,1,Timeout na API de autenticação,1,2026-11-21,14
+INC000393,2026-09-24,4,3,3,1,6,Lentidão no portal de vendas,2,2026-09-28,4
+INC000394,2026-08-25,4,3,1,2,5,Usuário não consegue acessar o sistema,2,2026-08-25,0
+INC000395,2026-09-01,4,3,4,1,5,Timeout na API de autenticação,2,2026-09-06,5
+INC000396,2026-03-21,1,3,2,2,3,Lentidão no portal de vendas,2,2026-03-24,3
+INC000397,2026-05-17,3,3,3,4,4,Usuário não consegue acessar o sistema,1,2026-05-17,0
+INC000398,2026-11-02,1,3,2,1,2,Banco de dados indisponível,3,2026-11-10,8
+INC000399,2026-02-26,3,3,1,3,5,Usuário não consegue acessar o sistema,1,2026-02-27,1
+INC000400,2026-10-03,4,3,4,3,3,Lentidão no portal de vendas,1,2026-10-06,3
+INC000401,2026-02-19,1,3,4,1,1,Banco de dados indisponível,1,2026-02-28,9
+INC000402,2025-12-30,3,3,2,2,3,Usuário não consegue acessar o sistema,3,2026-01-01,2
+INC000403,2026-10-05,2,3,2,3,4,Lentidão no portal de vendas,3,2026-10-06,1
+INC000404,2026-06-02,1,3,1,2,3,Lentidão no portal de vendas,2,2026-06-05,3
+INC000405,2026-04-23,3,3,2,1,2,Usuário não consegue acessar o sistema,1,2026-05-05,12
+INC000406,2026-04-03,1,3,3,2,1,Erro ao processar pagamento,2,2026-04-04,1
+INC000407,2026-02-09,4,3,4,1,2,Lentidão no portal de vendas,2,2026-02-19,10
+INC000408,2026-11-16,4,3,1,3,2,Usuário não consegue acessar o sistema,2,2026-11-19,3
+INC000409,2026-11-06,2,3,3,1,1,Timeout na API de autenticação,2,2026-11-10,4
+INC000410,2026-11-24,4,3,1,1,3,Timeout na API de autenticação,3,2026-11-25,1
+INC000411,2026-09-28,4,3,4,3,6,Timeout na API de autenticação,2,2026-09-28,0
+INC000412,2025-12-31,4,3,3,1,3,Lentidão no portal de vendas,1,2025-12-31,0
+INC000413,2026-08-19,3,3,4,1,3,Timeout na API de autenticação,3,2026-08-20,1
+INC000414,2026-05-09,2,3,4,2,1,Usuário não consegue acessar o sistema,1,2026-05-12,3
+INC000415,2026-05-14,4,3,1,4,2,Usuário não consegue acessar o sistema,2,2026-05-15,1
+INC000416,2026-08-04,2,3,2,3,3,Erro ao processar pagamento,1,2026-08-06,2
+INC000417,2026-12-01,1,3,1,1,2,Timeout na API de autenticação,1,2026-12-14,13
+INC000418,2026-12-22,1,1,3,1,3,Lentidão no portal de vendas,3,,
+INC000419,2026-04-06,4,3,4,1,1,Timeout na API de autenticação,2,2026-04-10,4
+INC000420,2026-06-07,3,3,4,1,3,Usuário não consegue acessar o sistema,3,2026-06-14,7
+INC000421,2026-10-11,2,3,3,2,5,Usuário não consegue acessar o sistema,1,2026-10-14,3
+INC000422,2026-09-20,1,3,3,1,5,Erro ao processar pagamento,2,2026-09-24,4
+INC000423,2026-02-09,2,3,2,3,1,Timeout na API de autenticação,1,2026-02-12,3
+INC000424,2026-01-13,2,3,3,2,4,Timeout na API de autenticação,3,2026-01-15,2
+INC000425,2026-10-11,4,3,4,2,3,Erro ao processar pagamento,1,2026-10-15,4
+INC000426,2026-01-17,1,3,1,2,6,Erro ao processar pagamento,2,2026-01-22,5
+INC000427,2026-07-11,2,3,1,1,6,Usuário não consegue acessar o sistema,1,2026-07-13,2
+INC000428,2026-08-04,4,3,3,2,1,Timeout na API de autenticação,1,2026-08-09,5
+INC000429,2026-02-12,4,3,1,2,6,Lentidão no portal de vendas,2,2026-02-15,3
+INC000430,2026-12-14,3,3,1,2,4,Banco de dados indisponível,1,2026-12-21,7
+INC000431,2026-12-16,2,3,2,2,5,Timeout na API de autenticação,2,2026-12-17,1
+INC000432,2026-02-10,1,3,3,1,5,Usuário não consegue acessar o sistema,2,2026-02-14,4
+INC000433,2026-01-23,4,3,4,1,1,Banco de dados indisponível,2,2026-01-25,2
+INC000434,2026-10-10,1,3,4,3,3,Lentidão no portal de vendas,1,2026-10-12,2
+INC000435,2026-08-05,1,3,1,2,1,Lentidão no portal de vendas,1,2026-08-11,6
+INC000436,2026-07-23,4,3,1,3,3,Timeout na API de autenticação,1,2026-07-24,1
+INC000437,2026-09-08,2,3,4,4,1,Timeout na API de autenticação,2,2026-09-08,0
+INC000438,2026-05-02,1,3,4,1,2,Erro ao processar pagamento,2,2026-05-08,6
+INC000439,2026-06-29,1,3,2,1,5,Erro ao processar pagamento,1,2026-07-07,8
+INC000440,2026-12-23,4,1,3,1,3,Timeout na API de autenticação,1,,
+INC000441,2026-07-31,2,3,4,2,3,Usuário não consegue acessar o sistema,1,2026-07-31,0
+INC000442,2026-12-24,4,3,4,3,6,Timeout na API de autenticação,2,2026-12-27,3
+INC000443,2026-10-29,3,3,3,3,6,Usuário não consegue acessar o sistema,1,2026-11-01,3
+INC000444,2026-11-19,2,3,3,4,4,Erro ao processar pagamento,1,2026-11-19,0
+INC000445,2026-04-03,2,3,4,3,6,Erro ao processar pagamento,1,2026-04-03,0
+INC000446,2026-06-10,2,3,2,1,4,Timeout na API de autenticação,1,2026-06-16,6
+INC000447,2026-05-01,2,3,3,1,6,Lentidão no portal de vendas,1,2026-05-02,1
+INC000448,2026-01-27,2,3,4,1,4,Banco de dados indisponível,1,2026-02-03,7
+INC000449,2026-12-17,2,3,2,2,2,Usuário não consegue acessar o sistema,1,2026-12-24,7
+INC000450,2026-07-25,4,3,1,1,1,Timeout na API de autenticação,3,2026-07-28,3
+INC000451,2026-10-01,3,3,1,1,5,Usuário não consegue acessar o sistema,1,2026-10-16,15
+INC000452,2026-10-27,2,3,3,1,6,Lentidão no portal de vendas,2,2026-11-07,11
+INC000453,2026-07-16,3,3,4,2,2,Banco de dados indisponível,1,2026-07-16,0
+INC000454,2026-08-08,2,3,3,1,2,Erro ao processar pagamento,1,2026-08-11,3
+INC000455,2026-07-20,2,3,3,2,1,Timeout na API de autenticação,1,2026-07-23,3
+INC000456,2026-02-07,2,3,2,1,1,Lentidão no portal de vendas,2,2026-02-19,12
+INC000457,2026-01-29,4,3,1,3,6,Banco de dados indisponível,1,2026-02-01,3
+INC000458,2026-07-11,3,3,1,1,3,Lentidão no portal de vendas,2,2026-07-20,9
+INC000459,2026-07-31,3,3,2,2,4,Banco de dados indisponível,2,2026-08-03,3
+INC000460,2026-04-09,2,3,4,3,2,Erro ao processar pagamento,1,2026-04-11,2
+INC000461,2026-10-16,4,3,3,2,1,Erro ao processar pagamento,1,2026-10-16,0
+INC000462,2026-11-06,1,3,1,1,1,Usuário não consegue acessar o sistema,2,2026-11-09,3
+INC000463,2026-04-27,2,3,1,2,6,Erro ao processar pagamento,1,2026-05-03,6
+INC000464,2026-02-22,3,3,2,3,3,Lentidão no portal de vendas,2,2026-02-23,1
+INC000465,2026-03-13,3,3,4,2,3,Usuário não consegue acessar o sistema,2,2026-03-19,6
+INC000466,2026-09-06,3,3,3,1,2,Timeout na API de autenticação,1,2026-09-14,8
+INC000467,2026-06-12,2,3,3,3,3,Lentidão no portal de vendas,1,2026-06-15,3
+INC000468,2026-02-14,2,3,3,3,1,Erro ao processar pagamento,1,2026-02-14,0
+INC000469,2026-10-16,2,3,4,1,1,Banco de dados indisponível,3,2026-10-20,4
+INC000470,2026-11-08,1,3,4,1,4,Lentidão no portal de vendas,1,2026-11-15,7
+INC000471,2026-03-22,3,3,2,1,5,Usuário não consegue acessar o sistema,1,2026-04-02,11
+INC000472,2026-05-12,4,3,2,1,1,Usuário não consegue acessar o sistema,2,2026-05-24,12
+INC000473,2026-10-19,3,3,4,1,3,Erro ao processar pagamento,1,2026-10-19,0
+INC000474,2026-10-24,4,3,2,1,6,Usuário não consegue acessar o sistema,1,2026-10-29,5
+INC000475,2026-08-17,4,3,1,2,6,Banco de dados indisponível,1,2026-08-20,3
+INC000476,2026-07-17,1,3,1,1,5,Timeout na API de autenticação,1,2026-07-19,2
+INC000477,2026-11-14,2,3,3,3,3,Erro ao processar pagamento,3,2026-11-15,1
+INC000478,2026-04-30,2,3,1,1,1,Erro ao processar pagamento,2,2026-05-03,3
+INC000479,2026-03-26,1,3,4,1,3,Banco de dados indisponível,1,2026-04-10,15
+INC000480,2026-04-21,2,3,4,1,3,Erro ao processar pagamento,1,2026-04-27,6
+INC000481,2026-01-19,1,3,2,2,1,Usuário não consegue acessar o sistema,1,2026-01-21,2
+INC000482,2026-03-02,4,3,1,2,3,Timeout na API de autenticação,1,2026-03-02,0
+INC000483,2026-11-21,3,3,2,1,1,Usuário não consegue acessar o sistema,1,2026-11-28,7
+INC000484,2026-07-14,4,3,2,4,2,Timeout na API de autenticação,1,2026-07-14,0
+INC000485,2026-11-22,4,3,4,3,2,Timeout na API de autenticação,1,2026-11-23,1
+INC000486,2026-02-27,2,3,2,2,2,Banco de dados indisponível,1,2026-03-05,6
+INC000487,2026-06-26,4,3,3,2,5,Timeout na API de autenticação,1,2026-06-28,2
+INC000488,2026-04-16,4,3,3,1,3,Lentidão no portal de vendas,2,2026-04-29,13
+INC000489,2026-03-10,2,3,4,2,4,Usuário não consegue acessar o sistema,2,2026-03-15,5
+INC000490,2026-12-22,3,3,1,2,3,Timeout na API de autenticação,2,2026-12-24,2
+INC000491,2026-10-17,3,3,1,1,6,Timeout na API de autenticação,1,2026-10-23,6
+INC000492,2026-05-10,3,3,3,1,5,Erro ao processar pagamento,1,2026-05-16,6
+INC000493,2026-07-23,1,3,2,1,2,Banco de dados indisponível,1,2026-07-26,3
+INC000494,2026-02-27,4,3,1,2,5,Erro ao processar pagamento,1,2026-03-01,2
+INC000495,2026-03-28,1,3,4,2,2,Lentidão no portal de vendas,1,2026-04-02,5
+INC000496,2026-01-14,4,3,1,3,2,Lentidão no portal de vendas,2,2026-01-16,2
+INC000497,2026-10-25,1,3,4,2,1,Erro ao processar pagamento,1,2026-10-28,3
+INC000498,2026-03-06,1,3,1,1,6,Erro ao processar pagamento,1,2026-03-17,11
+INC000499,2026-04-10,3,3,1,2,4,Banco de dados indisponível,1,2026-04-11,1
+INC000500,2026-04-27,2,3,3,1,6,Usuário não consegue acessar o sistema,1,2026-05-03,6
+INC000501,2026-05-17,1,3,3,1,3,Usuário não consegue acessar o sistema,1,2026-05-26,9
+INC000502,2026-08-23,4,3,2,1,3,Timeout na API de autenticação,1,2026-09-04,12
+INC000503,2026-04-17,4,3,2,4,2,Timeout na API de autenticação,2,2026-04-18,1
+INC000504,2026-02-08,3,3,1,1,6,Banco de dados indisponível,1,2026-02-20,12
+INC000505,2026-12-05,2,3,1,1,6,Usuário não consegue acessar o sistema,2,2026-12-16,11
+INC000506,2026-07-29,2,3,1,2,1,Usuário não consegue acessar o sistema,1,2026-08-01,3
+INC000507,2026-07-08,3,3,1,4,3,Timeout na API de autenticação,1,2026-07-08,0
+INC000508,2026-06-26,2,3,1,3,1,Timeout na API de autenticação,1,2026-06-28,2
+INC000509,2026-01-03,2,3,4,1,2,Lentidão no portal de vendas,1,2026-01-18,15
+INC000510,2026-08-11,2,3,1,1,3,Lentidão no portal de vendas,1,2026-08-15,4
+INC000511,2026-11-07,4,3,2,3,1,Timeout na API de autenticação,1,2026-11-10,3
+INC000512,2026-12-02,4,3,4,2,1,Banco de dados indisponível,2,2026-12-05,3
+INC000513,2026-08-04,4,3,3,2,1,Erro ao processar pagamento,2,2026-08-05,1
+INC000514,2026-12-19,1,3,1,3,5,Banco de dados indisponível,1,2026-12-21,2
+INC000515,2026-10-16,1,3,3,2,2,Banco de dados indisponível,2,2026-10-19,3
+INC000516,2026-08-02,2,3,4,1,5,Erro ao processar pagamento,2,2026-08-08,6
+INC000517,2026-09-28,3,3,4,1,4,Banco de dados indisponível,1,2026-10-04,6
+INC000518,2026-02-25,3,3,3,1,6,Lentidão no portal de vendas,1,2026-03-09,12
+INC000519,2026-04-23,2,3,1,1,4,Timeout na API de autenticação,3,2026-04-27,4
+INC000520,2026-07-31,3,3,2,2,2,Banco de dados indisponível,2,2026-08-06,6
+INC000521,2026-04-25,3,3,3,2,3,Timeout na API de autenticação,2,2026-04-27,2
+INC000522,2026-11-30,3,3,4,2,1,Lentidão no portal de vendas,1,2026-12-02,2
+INC000523,2026-09-15,2,3,2,2,6,Timeout na API de autenticação,1,2026-09-21,6
+INC000524,2026-03-29,1,3,4,1,6,Banco de dados indisponível,1,2026-04-11,13
+INC000525,2026-11-29,1,3,3,1,5,Lentidão no portal de vendas,2,2026-12-08,9
+INC000526,2026-03-05,4,3,3,2,1,Banco de dados indisponível,2,2026-03-05,0
+INC000527,2026-04-22,4,3,2,1,2,Lentidão no portal de vendas,2,2026-05-07,15
+INC000528,2026-03-27,4,3,2,4,4,Lentidão no portal de vendas,1,2026-03-27,0
+INC000529,2026-04-05,1,3,3,1,6,Banco de dados indisponível,2,2026-04-13,8
+INC000530,2026-07-31,4,3,4,1,3,Usuário não consegue acessar o sistema,2,2026-08-07,7
+INC000531,2026-11-17,1,3,4,1,6,Usuário não consegue acessar o sistema,1,2026-12-01,14
+INC000532,2026-10-29,2,3,2,2,5,Banco de dados indisponível,2,2026-10-29,0
+INC000533,2026-04-20,4,3,2,1,2,Banco de dados indisponível,2,2026-04-26,6
+INC000534,2026-01-11,2,3,1,1,3,Timeout na API de autenticação,2,2026-01-21,10
+INC000535,2026-06-29,2,3,1,4,5,Erro ao processar pagamento,1,2026-06-29,0
+INC000536,2026-04-03,2,3,1,2,4,Timeout na API de autenticação,2,2026-04-05,2
+INC000537,2026-02-12,1,3,1,1,2,Banco de dados indisponível,2,2026-02-25,13
+INC000538,2026-12-03,2,3,1,1,1,Banco de dados indisponível,1,2026-12-08,5
+INC000539,2026-08-18,4,3,1,1,4,Timeout na API de autenticação,2,2026-08-19,1
+INC000540,2026-12-20,1,3,3,2,4,Usuário não consegue acessar o sistema,3,2026-12-24,4
+INC000541,2026-08-04,2,3,1,3,5,Usuário não consegue acessar o sistema,2,2026-08-04,0
+INC000542,2026-04-11,2,3,3,1,6,Lentidão no portal de vendas,1,2026-04-24,13
+INC000543,2026-05-02,3,3,4,2,5,Banco de dados indisponível,3,2026-05-09,7
+INC000544,2025-12-31,1,3,3,2,1,Usuário não consegue acessar o sistema,1,2026-01-02,2
+INC000545,2026-08-10,1,3,4,1,5,Banco de dados indisponível,2,2026-08-22,12
+INC000546,2026-01-20,3,3,2,1,3,Banco de dados indisponível,2,2026-01-20,0
+INC000547,2026-03-02,2,3,4,1,3,Usuário não consegue acessar o sistema,1,2026-03-15,13
+INC000548,2026-06-11,4,3,4,1,2,Timeout na API de autenticação,1,2026-06-15,4
+INC000549,2026-02-16,4,3,1,1,3,Erro ao processar pagamento,2,2026-02-26,10
+INC000550,2026-01-08,2,3,3,1,6,Timeout na API de autenticação,1,2026-01-13,5
+INC000551,2026-08-28,2,3,2,1,1,Erro ao processar pagamento,1,2026-09-03,6
+INC000552,2026-02-04,3,3,2,1,4,Lentidão no portal de vendas,3,2026-02-15,11
+INC000553,2026-04-02,3,3,1,2,1,Timeout na API de autenticação,2,2026-04-08,6
+INC000554,2026-08-25,3,3,3,2,1,Lentidão no portal de vendas,3,2026-08-30,5
+INC000555,2026-10-21,1,3,3,2,6,Banco de dados indisponível,1,2026-10-27,6
+INC000556,2026-12-11,1,3,4,1,5,Banco de dados indisponível,1,2026-12-12,1
+INC000557,2026-07-20,2,3,2,2,5,Lentidão no portal de vendas,1,2026-07-25,5
+INC000558,2026-05-18,4,3,2,3,1,Lentidão no portal de vendas,1,2026-05-19,1
+INC000559,2026-03-26,3,3,4,1,3,Lentidão no portal de vendas,1,2026-03-27,1
+INC000560,2026-10-09,3,3,4,2,6,Erro ao processar pagamento,1,2026-10-15,6
+INC000561,2026-07-31,2,3,4,3,1,Lentidão no portal de vendas,1,2026-07-31,0
+INC000562,2026-11-10,4,3,1,4,4,Erro ao processar pagamento,2,2026-11-10,0
+INC000563,2026-04-19,3,3,3,2,3,Banco de dados indisponível,1,2026-04-25,6
+INC000564,2026-10-17,4,3,1,2,1,Timeout na API de autenticação,2,2026-10-18,1
+INC000565,2026-11-29,4,3,4,1,1,Erro ao processar pagamento,1,2026-12-02,3
+INC000566,2026-04-14,2,3,4,1,4,Lentidão no portal de vendas,2,2026-04-15,1
+INC000567,2026-07-26,4,3,4,3,3,Usuário não consegue acessar o sistema,3,2026-07-26,0
+INC000568,2026-07-18,4,3,4,1,4,Erro ao processar pagamento,2,2026-07-18,0
+INC000569,2026-05-04,3,3,3,2,4,Timeout na API de autenticação,1,2026-05-06,2
+INC000570,2026-09-04,1,3,3,1,5,Timeout na API de autenticação,1,2026-09-07,3
+INC000571,2026-03-11,2,3,3,2,4,Erro ao processar pagamento,1,2026-03-15,4
+INC000572,2026-09-10,4,3,1,2,2,Usuário não consegue acessar o sistema,1,2026-09-16,6
+INC000573,2026-07-05,3,3,3,1,3,Usuário não consegue acessar o sistema,1,2026-07-15,10
+INC000574,2026-08-21,2,3,2,2,6,Timeout na API de autenticação,1,2026-08-23,2
+INC000575,2026-02-21,4,3,2,2,1,Erro ao processar pagamento,1,2026-02-25,4
+INC000576,2026-01-11,1,3,4,2,2,Usuário não consegue acessar o sistema,1,2026-01-11,0
+INC000577,2026-03-08,3,3,1,2,3,Banco de dados indisponível,1,2026-03-13,5
+INC000578,2026-02-23,1,3,3,1,6,Lentidão no portal de vendas,1,2026-02-27,4
+INC000579,2026-04-08,1,3,1,2,4,Timeout na API de autenticação,1,2026-04-13,5
+INC000580,2026-11-26,1,3,2,3,2,Lentidão no portal de vendas,2,2026-11-27,1
+INC000581,2026-05-17,2,3,2,3,1,Lentidão no portal de vendas,2,2026-05-17,0
+INC000582,2026-11-22,4,3,1,2,1,Lentidão no portal de vendas,2,2026-11-23,1
+INC000583,2026-11-11,4,3,3,1,2,Timeout na API de autenticação,1,2026-11-20,9
+INC000584,2026-08-31,4,3,4,3,4,Erro ao processar pagamento,1,2026-09-02,2
+INC000585,2026-06-26,1,3,1,1,5,Banco de dados indisponível,2,2026-07-11,15
+INC000586,2026-07-08,3,3,4,2,4,Lentidão no portal de vendas,1,2026-07-09,1
+INC000587,2026-09-19,3,3,3,1,1,Timeout na API de autenticação,2,2026-09-21,2
+INC000588,2026-07-09,1,3,1,1,1,Banco de dados indisponível,1,2026-07-22,13
+INC000589,2026-02-10,4,3,1,2,5,Banco de dados indisponível,1,2026-02-15,5
+INC000590,2026-09-11,2,3,1,1,1,Timeout na API de autenticação,1,2026-09-17,6
+INC000591,2026-11-04,2,3,3,3,1,Timeout na API de autenticação,3,2026-11-04,0
+INC000592,2026-06-25,1,3,4,4,4,Lentidão no portal de vendas,2,2026-06-25,0
+INC000593,2026-01-13,3,3,2,2,2,Timeout na API de autenticação,1,2026-01-19,6
+INC000594,2026-04-03,1,3,2,2,1,Erro ao processar pagamento,1,2026-04-09,6
+INC000595,2026-03-24,4,3,4,2,3,Banco de dados indisponível,2,2026-03-28,4
+INC000596,2026-08-07,2,3,3,2,5,Banco de dados indisponível,2,2026-08-07,0
+INC000597,2026-05-25,2,3,2,2,2,Timeout na API de autenticação,1,2026-05-31,6
+INC000598,2026-02-11,1,3,3,1,6,Lentidão no portal de vendas,2,2026-02-16,5
+INC000599,2026-02-11,4,3,3,3,3,Lentidão no portal de vendas,1,2026-02-12,1
+INC000600,2026-12-20,1,1,4,1,1,Lentidão no portal de vendas,3,,
+INC000601,2026-08-25,3,3,4,1,6,Banco de dados indisponível,1,2026-09-07,13
+INC000602,2026-01-24,2,3,4,1,1,Erro ao processar pagamento,2,2026-01-25,1
+INC000603,2026-01-07,3,3,3,1,3,Banco de dados indisponível,1,2026-01-15,8
+INC000604,2026-07-07,3,3,3,1,4,Usuário não consegue acessar o sistema,1,2026-07-22,15
+INC000605,2026-01-09,1,3,1,2,4,Usuário não consegue acessar o sistema,1,2026-01-14,5
+INC000606,2026-06-07,4,3,4,1,2,Timeout na API de autenticação,1,2026-06-15,8
+INC000607,2026-08-26,1,3,1,2,3,Erro ao processar pagamento,1,2026-08-29,3
+INC000608,2026-06-24,2,3,3,3,1,Usuário não consegue acessar o sistema,2,2026-06-25,1
+INC000609,2026-03-02,2,3,3,3,2,Lentidão no portal de vendas,1,2026-03-03,1
+INC000610,2026-06-13,3,3,1,1,2,Lentidão no portal de vendas,2,2026-06-13,0
+INC000611,2026-01-27,2,3,2,1,4,Usuário não consegue acessar o sistema,1,2026-02-05,9
+INC000612,2026-12-05,1,3,1,1,2,Timeout na API de autenticação,2,2026-12-16,11
+INC000613,2026-01-01,2,3,3,3,1,Usuário não consegue acessar o sistema,1,2026-01-01,0
+INC000614,2026-09-12,4,3,1,1,4,Lentidão no portal de vendas,2,2026-09-16,4
+INC000615,2026-10-19,2,3,4,2,2,Usuário não consegue acessar o sistema,2,2026-10-23,4
+INC000616,2026-07-19,3,3,3,1,6,Usuário não consegue acessar o sistema,1,2026-07-21,2
+INC000617,2026-04-29,2,3,4,1,1,Timeout na API de autenticação,1,2026-05-07,8
+INC000618,2026-07-03,3,3,4,1,5,Banco de dados indisponível,2,2026-07-06,3
+INC000619,2026-04-25,3,3,3,3,1,Usuário não consegue acessar o sistema,1,2026-04-26,1
+INC000620,2026-07-24,4,3,2,2,6,Timeout na API de autenticação,1,2026-07-30,6
+INC000621,2026-06-13,3,3,2,2,5,Erro ao processar pagamento,1,2026-06-18,5
+INC000622,2026-09-18,1,3,1,3,6,Erro ao processar pagamento,1,2026-09-20,2
+INC000623,2026-06-17,1,3,2,2,6,Timeout na API de autenticação,3,2026-06-24,7
+INC000624,2026-07-13,2,3,4,1,3,Banco de dados indisponível,3,2026-07-13,0
+INC000625,2026-05-04,1,3,3,3,5,Usuário não consegue acessar o sistema,1,2026-05-04,0
+INC000626,2026-02-22,4,3,1,2,3,Timeout na API de autenticação,1,2026-02-26,4
+INC000627,2026-08-29,4,3,3,2,6,Banco de dados indisponível,1,2026-08-30,1
+INC000628,2026-04-08,3,3,4,3,6,Timeout na API de autenticação,1,2026-04-08,0
+INC000629,2026-02-26,2,3,2,1,6,Erro ao processar pagamento,2,2026-03-08,10
+INC000630,2025-12-31,1,3,2,2,5,Usuário não consegue acessar o sistema,2,2026-01-02,2
+INC000631,2026-03-21,2,3,3,1,3,Banco de dados indisponível,1,2026-03-22,1
+INC000632,2026-08-19,4,3,1,1,2,Banco de dados indisponível,1,2026-08-19,0
+INC000633,2026-03-12,3,3,2,1,4,Banco de dados indisponível,2,2026-03-18,6
+INC000634,2026-08-27,2,3,1,2,2,Usuário não consegue acessar o sistema,1,2026-08-29,2
+INC000635,2026-12-25,1,3,3,1,3,Usuário não consegue acessar o sistema,1,2026-12-27,2
+INC000636,2026-03-29,1,3,3,3,1,Timeout na API de autenticação,1,2026-04-01,3
+INC000637,2026-08-15,2,3,4,2,5,Timeout na API de autenticação,2,2026-08-22,7
+INC000638,2026-09-07,4,3,1,3,6,Lentidão no portal de vendas,1,2026-09-09,2
+INC000639,2026-12-09,2,3,1,1,1,Usuário não consegue acessar o sistema,2,2026-12-22,13
+INC000640,2026-02-16,4,3,4,3,5,Erro ao processar pagamento,2,2026-02-17,1
+INC000641,2026-11-29,1,3,4,1,4,Banco de dados indisponível,1,2026-12-10,11
+INC000642,2026-07-24,2,3,4,3,5,Erro ao processar pagamento,1,2026-07-25,1
+INC000643,2026-11-13,1,3,3,1,2,Usuário não consegue acessar o sistema,2,2026-11-16,3
+INC000644,2026-07-23,4,3,2,1,6,Timeout na API de autenticação,1,2026-08-06,14
+INC000645,2026-06-07,4,3,1,1,6,Timeout na API de autenticação,1,2026-06-22,15
+INC000646,2026-08-25,1,3,3,2,6,Timeout na API de autenticação,2,2026-08-30,5
+INC000647,2026-03-04,3,3,2,1,5,Banco de dados indisponível,2,2026-03-08,4
+INC000648,2026-05-01,1,3,1,1,3,Erro ao processar pagamento,1,2026-05-12,11
+INC000649,2026-07-10,2,3,3,1,2,Lentidão no portal de vendas,2,2026-07-18,8
+INC000650,2026-07-04,4,3,2,2,1,Timeout na API de autenticação,3,2026-07-11,7
+INC000651,2026-05-28,1,3,2,2,5,Banco de dados indisponível,1,2026-05-31,3
+INC000652,2026-11-16,1,3,3,2,6,Lentidão no portal de vendas,1,2026-11-21,5
+INC000653,2026-10-24,3,3,4,2,3,Lentidão no portal de vendas,1,2026-10-28,4
+INC000654,2026-10-25,1,3,1,2,5,Erro ao processar pagamento,1,2026-10-30,5
+INC000655,2026-01-19,4,3,3,1,1,Banco de dados indisponível,1,2026-01-28,9
+INC000656,2026-05-07,4,3,1,2,1,Usuário não consegue acessar o sistema,1,2026-05-13,6
+INC000657,2026-07-04,2,3,4,1,4,Timeout na API de autenticação,1,2026-07-09,5
+INC000658,2026-02-14,1,3,1,2,5,Timeout na API de autenticação,3,2026-02-16,2
+INC000659,2026-10-22,4,3,3,1,1,Erro ao processar pagamento,2,2026-11-03,12
+INC000660,2026-02-05,3,3,4,2,2,Usuário não consegue acessar o sistema,2,2026-02-12,7
+INC000661,2026-12-06,2,1,4,4,4,Timeout na API de autenticação,1,,
+INC000662,2026-10-23,3,3,2,1,5,Erro ao processar pagamento,3,2026-11-04,12
+INC000663,2026-07-22,4,3,4,2,3,Timeout na API de autenticação,3,2026-07-26,4
+INC000664,2026-09-26,1,3,1,2,4,Timeout na API de autenticação,3,2026-09-27,1
+INC000665,2026-10-06,2,3,3,1,3,Banco de dados indisponível,2,2026-10-09,3
+INC000666,2026-09-17,3,3,1,2,6,Erro ao processar pagamento,1,2026-09-18,1
+INC000667,2026-09-14,3,3,2,1,4,Usuário não consegue acessar o sistema,1,2026-09-16,2
+INC000668,2026-02-21,4,3,4,1,6,Usuário não consegue acessar o sistema,2,2026-02-27,6
+INC000669,2026-08-12,3,3,1,1,2,Erro ao processar pagamento,2,2026-08-24,12
+INC000670,2026-10-03,4,3,4,2,6,Usuário não consegue acessar o sistema,1,2026-10-09,6
+INC000671,2026-12-03,4,1,4,3,6,Usuário não consegue acessar o sistema,2,,
+INC000672,2026-07-02,4,3,1,1,4,Usuário não consegue acessar o sistema,2,2026-07-13,11
+INC000673,2026-06-15,4,3,3,4,5,Banco de dados indisponível,1,2026-06-16,1
+INC000674,2026-07-10,3,3,4,1,5,Banco de dados indisponível,1,2026-07-12,2
+INC000675,2026-09-28,1,3,4,3,4,Usuário não consegue acessar o sistema,2,2026-10-01,3
+INC000676,2026-09-16,2,3,3,1,6,Lentidão no portal de vendas,1,2026-09-22,6
+INC000677,2026-12-26,2,3,1,3,3,Banco de dados indisponível,1,2026-12-26,0
+INC000678,2026-07-14,1,3,2,2,3,Banco de dados indisponível,1,2026-07-20,6
+INC000679,2026-07-16,2,3,3,4,6,Lentidão no portal de vendas,1,2026-07-16,0
+INC000680,2026-09-30,3,3,1,1,3,Usuário não consegue acessar o sistema,2,2026-10-04,4
+INC000681,2026-03-26,4,3,2,3,3,Usuário não consegue acessar o sistema,1,2026-03-26,0
+INC000682,2026-11-11,4,3,4,2,1,Banco de dados indisponível,1,2026-11-17,6
+INC000683,2026-04-17,1,3,4,4,4,Usuário não consegue acessar o sistema,1,2026-04-17,0
+INC000684,2026-10-19,4,3,2,2,4,Usuário não consegue acessar o sistema,1,2026-10-26,7
+INC000685,2026-11-06,4,3,4,1,5,Usuário não consegue acessar o sistema,2,2026-11-09,3
+INC000686,2026-11-07,4,3,1,1,1,Timeout na API de autenticação,1,2026-11-20,13
+INC000687,2026-05-11,2,3,4,1,2,Erro ao processar pagamento,2,2026-05-17,6
+INC000688,2026-07-13,4,3,4,1,4,Timeout na API de autenticação,2,2026-07-28,15
+INC000689,2026-01-24,2,3,1,1,4,Banco de dados indisponível,1,2026-01-28,4
+INC000690,2026-10-28,2,3,4,1,4,Banco de dados indisponível,1,2026-11-02,5
+INC000691,2026-02-20,3,3,2,3,1,Usuário não consegue acessar o sistema,2,2026-02-21,1
+INC000692,2025-12-29,1,3,2,4,2,Usuário não consegue acessar o sistema,1,2025-12-29,0
+INC000693,2026-07-12,4,3,3,3,3,Erro ao processar pagamento,1,2026-07-13,1
+INC000694,2026-06-08,4,3,1,1,1,Banco de dados indisponível,3,2026-06-13,5
+INC000695,2026-01-18,3,3,1,1,5,Erro ao processar pagamento,2,2026-02-01,14
+INC000696,2026-05-05,1,3,3,2,1,Usuário não consegue acessar o sistema,1,2026-05-06,1
+INC000697,2026-02-22,4,3,3,1,2,Timeout na API de autenticação,2,2026-03-05,11
+INC000698,2026-06-25,4,3,3,1,2,Timeout na API de autenticação,1,2026-07-03,8
+INC000699,2026-07-23,3,3,3,1,1,Erro ao processar pagamento,1,2026-08-04,12
+INC000700,2026-10-20,4,3,3,1,6,Usuário não consegue acessar o sistema,3,2026-10-22,2
+INC000701,2026-12-14,1,3,2,1,2,Erro ao processar pagamento,1,2026-12-21,7
+INC000702,2026-08-01,2,3,2,2,1,Banco de dados indisponível,2,2026-08-02,1
+INC000703,2026-03-11,1,3,2,1,1,Timeout na API de autenticação,2,2026-03-17,6
+INC000704,2026-07-05,3,3,2,1,4,Lentidão no portal de vendas,1,2026-07-06,1
+INC000705,2026-08-06,1,3,3,3,5,Lentidão no portal de vendas,1,2026-08-06,0
+INC000706,2026-01-08,2,3,4,1,5,Timeout na API de autenticação,1,2026-01-19,11
+INC000707,2026-05-21,3,3,1,1,5,Banco de dados indisponível,1,2026-05-26,5
+INC000708,2025-12-30,3,3,4,1,2,Timeout na API de autenticação,3,2026-01-04,5
+INC000709,2026-02-05,1,3,3,1,4,Usuário não consegue acessar o sistema,1,2026-02-20,15
+INC000710,2026-11-07,3,3,1,1,3,Lentidão no portal de vendas,2,2026-11-22,15
+INC000711,2026-12-11,3,3,1,1,6,Banco de dados indisponível,1,2026-12-20,9
+INC000712,2026-06-15,2,3,1,3,3,Lentidão no portal de vendas,2,2026-06-15,0
+INC000713,2026-07-19,1,3,1,2,6,Erro ao processar pagamento,2,2026-07-19,0
+INC000714,2026-11-25,3,3,2,1,4,Banco de dados indisponível,1,2026-12-08,13
+INC000715,2026-02-22,4,3,4,3,2,Usuário não consegue acessar o sistema,2,2026-02-22,0
+INC000716,2026-11-17,3,3,4,1,1,Usuário não consegue acessar o sistema,1,2026-12-01,14
+INC000717,2026-08-02,4,3,3,3,1,Usuário não consegue acessar o sistema,1,2026-08-04,2
+INC000718,2026-07-01,1,3,2,2,4,Erro ao processar pagamento,1,2026-07-05,4
+INC000719,2026-07-13,2,3,2,1,4,Usuário não consegue acessar o sistema,1,2026-07-22,9
+INC000720,2026-11-10,2,3,3,2,4,Lentidão no portal de vendas,2,2026-11-10,0
+INC000721,2026-05-12,4,3,3,2,6,Usuário não consegue acessar o sistema,1,2026-05-19,7
+INC000722,2026-02-17,2,3,3,1,6,Lentidão no portal de vendas,1,2026-02-17,0
+INC000723,2026-06-09,2,3,1,2,1,Lentidão no portal de vendas,1,2026-06-16,7
+INC000724,2026-02-16,3,3,2,1,6,Erro ao processar pagamento,3,2026-02-25,9
+INC000725,2026-03-29,2,3,4,2,4,Lentidão no portal de vendas,1,2026-04-01,3
+INC000726,2026-11-07,3,3,3,3,4,Lentidão no portal de vendas,2,2026-11-07,0
+INC000727,2026-08-15,1,3,1,1,4,Usuário não consegue acessar o sistema,1,2026-08-25,10
+INC000728,2026-06-07,1,3,3,1,6,Usuário não consegue acessar o sistema,1,2026-06-19,12
+INC000729,2026-05-01,3,3,2,1,4,Erro ao processar pagamento,2,2026-05-13,12
+INC000730,2026-10-26,4,3,1,2,6,Timeout na API de autenticação,1,2026-10-27,1
+INC000731,2026-12-03,2,3,2,1,6,Erro ao processar pagamento,1,2026-12-16,13
+INC000732,2026-10-07,2,3,2,1,1,Erro ao processar pagamento,3,2026-10-15,8
+INC000733,2026-02-20,4,3,3,3,5,Timeout na API de autenticação,1,2026-02-20,0
+INC000734,2026-07-16,2,3,2,2,3,Lentidão no portal de vendas,2,2026-07-21,5
+INC000735,2026-06-28,2,3,1,1,2,Usuário não consegue acessar o sistema,2,2026-07-12,14
+INC000736,2026-04-20,4,3,3,1,1,Banco de dados indisponível,1,2026-04-26,6
+INC000737,2026-08-25,2,3,2,1,3,Erro ao processar pagamento,1,2026-09-07,13
+INC000738,2026-09-23,3,3,3,1,6,Lentidão no portal de vendas,1,2026-10-05,12
+INC000739,2026-07-17,3,3,2,1,6,Erro ao processar pagamento,1,2026-07-23,6
+INC000740,2026-10-22,2,3,2,1,3,Lentidão no portal de vendas,1,2026-10-22,0
+INC000741,2026-12-03,4,3,1,2,4,Banco de dados indisponível,1,2026-12-08,5
+INC000742,2026-02-15,1,3,2,1,2,Usuário não consegue acessar o sistema,2,2026-02-20,5
+INC000743,2026-01-09,2,3,3,2,1,Lentidão no portal de vendas,1,2026-01-10,1
+INC000744,2026-02-03,4,3,4,1,3,Banco de dados indisponível,2,2026-02-14,11
+INC000745,2026-06-30,4,3,3,2,3,Lentidão no portal de vendas,1,2026-06-30,0
+INC000746,2026-07-30,1,3,2,2,5,Usuário não consegue acessar o sistema,1,2026-08-01,2
+INC000747,2026-04-27,1,3,4,1,6,Lentidão no portal de vendas,1,2026-05-02,5
+INC000748,2026-05-18,3,3,1,1,5,Erro ao processar pagamento,2,2026-05-26,8
+INC000749,2026-12-01,2,1,3,1,3,Erro ao processar pagamento,3,,
+INC000750,2026-04-02,3,3,1,3,3,Erro ao processar pagamento,1,2026-04-04,2
+INC000751,2026-10-20,2,3,3,2,2,Usuário não consegue acessar o sistema,1,2026-10-21,1
+INC000752,2026-11-08,3,3,3,1,4,Usuário não consegue acessar o sistema,1,2026-11-17,9
+INC000753,2026-09-23,2,3,2,2,6,Timeout na API de autenticação,1,2026-09-24,1
+INC000754,2026-03-09,1,3,3,2,5,Erro ao processar pagamento,1,2026-03-10,1
+INC000755,2026-06-08,3,3,1,1,3,Timeout na API de autenticação,1,2026-06-08,0
+INC000756,2026-02-23,4,3,3,1,6,Lentidão no portal de vendas,1,2026-03-03,8
+INC000757,2026-02-07,2,3,1,2,6,Banco de dados indisponível,1,2026-02-07,0
+INC000758,2026-08-08,3,3,2,1,3,Usuário não consegue acessar o sistema,3,2026-08-19,11
+INC000759,2026-04-24,1,3,3,1,3,Lentidão no portal de vendas,1,2026-05-02,8
+INC000760,2026-11-29,4,3,2,2,1,Erro ao processar pagamento,1,2026-11-29,0
+INC000761,2026-07-09,2,3,4,2,5,Banco de dados indisponível,2,2026-07-09,0
+INC000762,2026-05-14,1,3,3,2,1,Erro ao processar pagamento,1,2026-05-15,1
+INC000763,2026-08-05,2,3,2,1,6,Lentidão no portal de vendas,2,2026-08-15,10
+INC000764,2026-07-31,2,3,4,2,2,Lentidão no portal de vendas,1,2026-08-06,6
+INC000765,2026-09-09,4,3,2,1,3,Lentidão no portal de vendas,1,2026-09-14,5
+INC000766,2026-05-11,3,3,2,2,3,Usuário não consegue acessar o sistema,1,2026-05-18,7
+INC000767,2026-01-10,4,3,2,2,1,Lentidão no portal de vendas,2,2026-01-13,3
+INC000768,2026-02-02,2,3,1,2,4,Erro ao processar pagamento,3,2026-02-03,1
+INC000769,2026-01-20,1,3,2,1,5,Usuário não consegue acessar o sistema,2,2026-01-30,10
+INC000770,2026-09-21,3,3,2,1,6,Lentidão no portal de vendas,1,2026-10-06,15
+INC000771,2026-10-16,1,3,1,1,3,Usuário não consegue acessar o sistema,2,2026-10-17,1
+INC000772,2026-04-19,3,3,2,2,5,Timeout na API de autenticação,1,2026-04-25,6
+INC000773,2026-11-30,1,3,4,3,2,Lentidão no portal de vendas,1,2026-12-01,1
+INC000774,2026-04-07,1,3,4,2,4,Erro ao processar pagamento,1,2026-04-09,2
+INC000775,2026-01-08,4,3,2,1,2,Erro ao processar pagamento,1,2026-01-23,15
+INC000776,2026-08-19,2,3,3,1,5,Usuário não consegue acessar o sistema,1,2026-08-20,1
+INC000777,2026-05-23,3,3,2,2,2,Lentidão no portal de vendas,1,2026-05-27,4
+INC000778,2026-06-09,4,3,1,2,1,Timeout na API de autenticação,2,2026-06-14,5
+INC000779,2026-10-30,1,3,1,2,6,Banco de dados indisponível,1,2026-11-06,7
+INC000780,2026-05-08,1,3,3,2,2,Timeout na API de autenticação,1,2026-05-14,6
+INC000781,2026-07-19,1,3,1,3,2,Timeout na API de autenticação,1,2026-07-22,3
+INC000782,2026-04-15,4,3,3,1,5,Usuário não consegue acessar o sistema,1,2026-04-19,4
+INC000783,2026-04-21,1,3,3,1,5,Usuário não consegue acessar o sistema,1,2026-04-25,4
+INC000784,2026-09-30,3,3,2,1,4,Banco de dados indisponível,1,2026-10-03,3
+INC000785,2026-03-25,4,3,3,2,5,Timeout na API de autenticação,2,2026-03-29,4
+INC000786,2026-10-08,4,3,3,3,1,Banco de dados indisponível,1,2026-10-10,2
+INC000787,2026-11-14,1,3,4,1,4,Lentidão no portal de vendas,1,2026-11-27,13
+INC000788,2026-06-25,1,3,3,1,3,Lentidão no portal de vendas,1,2026-07-01,6
+INC000789,2026-05-20,4,3,1,1,3,Erro ao processar pagamento,1,2026-05-25,5
+INC000790,2026-06-15,2,3,4,3,5,Usuário não consegue acessar o sistema,2,2026-06-17,2
+INC000791,2026-05-11,2,3,4,1,4,Usuário não consegue acessar o sistema,2,2026-05-16,5
+INC000792,2026-11-13,1,3,1,3,5,Timeout na API de autenticação,2,2026-11-15,2
+INC000793,2026-06-02,4,3,4,2,2,Lentidão no portal de vendas,1,2026-06-02,0
+INC000794,2026-05-12,3,3,3,2,5,Lentidão no portal de vendas,1,2026-05-14,2
+INC000795,2026-07-09,3,3,2,3,5,Banco de dados indisponível,2,2026-07-09,0
+INC000796,2026-05-25,2,3,2,1,6,Erro ao processar pagamento,1,2026-05-28,3
+INC000797,2026-05-13,4,3,2,1,4,Banco de dados indisponível,1,2026-05-28,15
+INC000798,2026-06-17,3,3,3,1,2,Lentidão no portal de vendas,1,2026-07-01,14
+INC000799,2026-01-06,3,3,2,1,3,Erro ao processar pagamento,1,2026-01-20,14
+INC000800,2026-11-18,2,3,1,4,4,Usuário não consegue acessar o sistema,2,2026-11-19,1
+INC000801,2026-09-11,3,3,2,2,1,Lentidão no portal de vendas,1,2026-09-14,3
+INC000802,2026-09-17,1,3,4,3,4,Usuário não consegue acessar o sistema,1,2026-09-19,2
+INC000803,2026-05-27,4,3,1,2,1,Timeout na API de autenticação,3,2026-06-03,7
+INC000804,2026-08-10,1,3,1,2,4,Erro ao processar pagamento,1,2026-08-12,2
+INC000805,2026-12-04,3,1,2,2,6,Banco de dados indisponível,1,,
+INC000806,2026-04-28,3,3,1,1,3,Erro ao processar pagamento,2,2026-05-03,5
+INC000807,2026-03-18,3,3,1,1,1,Lentidão no portal de vendas,1,2026-03-20,2
+INC000808,2026-01-17,4,3,2,3,3,Banco de dados indisponível,1,2026-01-20,3
+INC000809,2026-10-08,1,3,2,1,1,Banco de dados indisponível,1,2026-10-22,14
+INC000810,2026-02-05,1,3,3,1,2,Banco de dados indisponível,2,2026-02-20,15
+INC000811,2026-06-07,4,3,4,1,3,Usuário não consegue acessar o sistema,1,2026-06-10,3
+INC000812,2026-06-25,2,3,3,1,5,Usuário não consegue acessar o sistema,1,2026-07-09,14
+INC000813,2026-08-15,2,3,3,1,4,Lentidão no portal de vendas,1,2026-08-21,6
+INC000814,2026-03-27,1,3,4,3,2,Erro ao processar pagamento,2,2026-03-28,1
+INC000815,2026-07-27,2,3,1,1,6,Erro ao processar pagamento,2,2026-08-07,11
+INC000816,2026-01-20,1,3,1,2,4,Banco de dados indisponível,1,2026-01-20,0
+INC000817,2026-09-14,2,3,2,2,5,Erro ao processar pagamento,1,2026-09-19,5
+INC000818,2026-09-09,2,3,3,4,6,Timeout na API de autenticação,1,2026-09-10,1
+INC000819,2026-06-20,3,3,1,3,6,Lentidão no portal de vendas,2,2026-06-21,1
+INC000820,2026-11-17,3,3,3,2,4,Banco de dados indisponível,2,2026-11-20,3
+INC000821,2026-02-08,4,3,4,1,2,Usuário não consegue acessar o sistema,1,2026-02-23,15
+INC000822,2026-01-02,3,3,2,1,5,Banco de dados indisponível,2,2026-01-04,2
+INC000823,2026-04-26,4,3,3,2,1,Usuário não consegue acessar o sistema,1,2026-05-01,5
+INC000824,2026-08-14,2,3,4,1,1,Usuário não consegue acessar o sistema,1,2026-08-24,10
+INC000825,2026-04-01,3,3,3,1,4,Usuário não consegue acessar o sistema,2,2026-04-09,8
+INC000826,2026-03-01,2,3,4,1,1,Usuário não consegue acessar o sistema,1,2026-03-13,12
+INC000827,2026-07-22,1,3,2,3,3,Usuário não consegue acessar o sistema,1,2026-07-23,1
+INC000828,2026-08-24,1,3,3,1,3,Usuário não consegue acessar o sistema,1,2026-08-26,2
+INC000829,2026-06-09,2,3,4,3,2,Banco de dados indisponível,2,2026-06-09,0
+INC000830,2026-02-26,1,3,1,2,1,Erro ao processar pagamento,1,2026-03-03,5
+INC000831,2026-03-01,4,3,4,1,4,Lentidão no portal de vendas,1,2026-03-15,14
+INC000832,2026-04-01,2,3,4,1,2,Timeout na API de autenticação,1,2026-04-12,11
+INC000833,2026-03-19,2,3,1,2,5,Timeout na API de autenticação,2,2026-03-26,7
+INC000834,2026-07-07,1,3,1,1,6,Timeout na API de autenticação,1,2026-07-20,13
+INC000835,2026-09-28,2,3,2,3,1,Usuário não consegue acessar o sistema,2,2026-09-28,0
+INC000836,2026-02-04,4,3,4,1,1,Usuário não consegue acessar o sistema,3,2026-02-09,5
+INC000837,2026-04-09,1,3,4,2,1,Lentidão no portal de vendas,1,2026-04-10,1
+INC000838,2026-07-04,3,3,3,2,5,Usuário não consegue acessar o sistema,2,2026-07-11,7
+INC000839,2026-03-22,1,3,3,1,1,Lentidão no portal de vendas,1,2026-03-30,8
+INC000840,2026-05-28,2,3,1,1,4,Usuário não consegue acessar o sistema,1,2026-06-03,6
+INC000841,2026-05-13,2,3,2,1,4,Timeout na API de autenticação,1,2026-05-13,0
+INC000842,2026-04-02,2,3,4,2,1,Usuário não consegue acessar o sistema,1,2026-04-08,6
+INC000843,2026-06-14,4,3,2,4,5,Timeout na API de autenticação,1,2026-06-15,1
+INC000844,2026-02-20,1,3,2,1,4,Erro ao processar pagamento,1,2026-02-21,1
+INC000845,2026-03-12,3,3,3,1,4,Lentidão no portal de vendas,1,2026-03-13,1
+INC000846,2026-09-26,3,3,4,2,2,Banco de dados indisponível,3,2026-09-30,4
+INC000847,2026-01-10,1,3,4,3,4,Banco de dados indisponível,2,2026-01-13,3
+INC000848,2026-07-11,1,3,3,1,2,Banco de dados indisponível,1,2026-07-23,12
+INC000849,2026-02-11,2,3,1,1,5,Erro ao processar pagamento,1,2026-02-18,7
+INC000850,2026-10-26,1,3,3,1,6,Banco de dados indisponível,1,2026-10-30,4
+INC000851,2026-04-02,1,3,1,1,4,Erro ao processar pagamento,1,2026-04-05,3
+INC000852,2026-11-25,2,3,2,1,3,Erro ao processar pagamento,2,2026-12-02,7
+INC000853,2026-12-17,3,3,4,3,4,Usuário não consegue acessar o sistema,3,2026-12-19,2
+INC000854,2026-12-06,2,3,3,3,5,Lentidão no portal de vendas,2,2026-12-09,3
+INC000855,2026-03-27,2,3,2,1,5,Erro ao processar pagamento,3,2026-03-28,1
+INC000856,2026-01-07,2,3,4,1,4,Erro ao processar pagamento,1,2026-01-22,15
+INC000857,2026-03-18,4,3,4,1,1,Timeout na API de autenticação,2,2026-03-18,0
+INC000858,2026-10-14,3,3,3,1,2,Banco de dados indisponível,1,2026-10-20,6
+INC000859,2026-11-22,3,3,4,3,5,Erro ao processar pagamento,1,2026-11-23,1
+INC000860,2026-07-06,2,3,4,2,6,Lentidão no portal de vendas,1,2026-07-08,2
+INC000861,2026-05-04,3,3,3,1,5,Banco de dados indisponível,1,2026-05-05,1
+INC000862,2026-08-27,3,3,4,3,1,Usuário não consegue acessar o sistema,1,2026-08-29,2
+INC000863,2026-06-13,2,3,3,3,5,Usuário não consegue acessar o sistema,1,2026-06-15,2
+INC000864,2026-05-29,1,3,1,2,5,Usuário não consegue acessar o sistema,1,2026-06-03,5
+INC000865,2026-04-20,3,3,3,1,2,Erro ao processar pagamento,1,2026-05-01,11
+INC000866,2026-10-02,4,3,2,2,5,Usuário não consegue acessar o sistema,1,2026-10-04,2
+INC000867,2026-04-28,3,3,1,1,2,Lentidão no portal de vendas,1,2026-04-28,0
+INC000868,2026-04-26,1,3,4,1,2,Erro ao processar pagamento,3,2026-04-28,2
+INC000869,2025-12-31,3,3,1,2,1,Timeout na API de autenticação,2,2026-01-01,1
+INC000870,2026-10-20,2,3,4,1,2,Lentidão no portal de vendas,3,2026-11-02,13
+INC000871,2026-04-26,1,3,1,2,2,Erro ao processar pagamento,1,2026-04-30,4
+INC000872,2026-01-12,3,3,1,1,1,Erro ao processar pagamento,1,2026-01-18,6
+INC000873,2026-05-16,3,3,2,1,4,Timeout na API de autenticação,1,2026-05-30,14
+INC000874,2026-10-19,3,3,1,3,5,Timeout na API de autenticação,2,2026-10-21,2
+INC000875,2026-03-25,3,3,4,1,5,Lentidão no portal de vendas,2,2026-04-08,14
+INC000876,2026-04-03,4,3,3,1,2,Usuário não consegue acessar o sistema,2,2026-04-14,11
+INC000877,2026-09-25,4,3,4,2,5,Banco de dados indisponível,1,2026-09-27,2
+INC000878,2026-06-08,2,3,3,3,3,Timeout na API de autenticação,1,2026-06-08,0
+INC000879,2026-09-22,1,3,3,2,1,Lentidão no portal de vendas,3,2026-09-24,2
+INC000880,2026-06-26,2,3,2,1,4,Usuário não consegue acessar o sistema,2,2026-06-26,0
+INC000881,2026-09-14,2,3,3,3,5,Timeout na API de autenticação,1,2026-09-16,2
+INC000882,2026-10-31,1,3,2,1,4,Lentidão no portal de vendas,3,2026-11-05,5
+INC000883,2026-02-09,2,3,3,3,6,Erro ao processar pagamento,3,2026-02-09,0
+INC000884,2026-08-28,4,3,1,1,4,Banco de dados indisponível,1,2026-09-12,15
+INC000885,2026-01-07,3,3,3,3,5,Timeout na API de autenticação,3,2026-01-09,2
+INC000886,2026-07-30,3,3,4,2,4,Timeout na API de autenticação,1,2026-08-03,4
+INC000887,2026-04-10,4,3,4,1,2,Timeout na API de autenticação,3,2026-04-13,3
+INC000888,2026-01-15,2,3,3,2,3,Banco de dados indisponível,1,2026-01-20,5
+INC000889,2026-10-03,2,3,1,2,1,Usuário não consegue acessar o sistema,1,2026-10-05,2
+INC000890,2026-01-05,2,3,2,1,1,Banco de dados indisponível,2,2026-01-11,6
+INC000891,2026-09-01,1,3,3,1,6,Erro ao processar pagamento,2,2026-09-05,4
+INC000892,2026-08-25,1,3,2,2,5,Banco de dados indisponível,1,2026-08-27,2
+INC000893,2026-07-25,3,3,4,2,1,Lentidão no portal de vendas,1,2026-07-30,5
+INC000894,2026-05-06,1,3,2,2,6,Erro ao processar pagamento,1,2026-05-13,7
+INC000895,2026-05-01,1,3,1,3,3,Usuário não consegue acessar o sistema,1,2026-05-04,3
+INC000896,2026-08-05,1,3,3,1,1,Usuário não consegue acessar o sistema,1,2026-08-05,0
+INC000897,2026-05-13,4,3,3,1,6,Erro ao processar pagamento,1,2026-05-18,5
+INC000898,2026-09-27,3,3,4,2,1,Banco de dados indisponível,1,2026-09-27,0
+INC000899,2026-04-19,4,3,4,1,6,Erro ao processar pagamento,1,2026-04-21,2
+INC000900,2026-02-10,1,3,1,1,1,Timeout na API de autenticação,1,2026-02-23,13
+INC000901,2026-09-19,4,3,2,2,5,Banco de dados indisponível,2,2026-09-19,0
+INC000902,2026-07-15,3,3,1,2,5,Usuário não consegue acessar o sistema,1,2026-07-18,3
+INC000903,2026-06-21,3,3,1,3,1,Erro ao processar pagamento,1,2026-06-24,3
+INC000904,2026-09-28,4,3,2,2,5,Timeout na API de autenticação,1,2026-09-28,0
+INC000905,2026-02-15,3,3,3,2,4,Usuário não consegue acessar o sistema,1,2026-02-21,6
+INC000906,2026-12-07,1,3,2,1,2,Lentidão no portal de vendas,2,2026-12-15,8
+INC000907,2026-11-25,1,3,2,4,1,Timeout na API de autenticação,1,2026-11-26,1
+INC000908,2026-10-17,2,3,3,1,5,Timeout na API de autenticação,1,2026-10-23,6
+INC000909,2026-11-19,2,3,4,1,1,Banco de dados indisponível,3,2026-11-29,10
+INC000910,2026-01-08,2,3,2,1,2,Usuário não consegue acessar o sistema,1,2026-01-09,1
+INC000911,2026-12-02,1,3,1,1,4,Banco de dados indisponível,2,2026-12-04,2
+INC000912,2026-09-08,2,3,3,2,3,Timeout na API de autenticação,2,2026-09-11,3
+INC000913,2026-10-30,1,3,1,1,6,Timeout na API de autenticação,1,2026-11-01,2
+INC000914,2026-02-16,3,3,1,2,5,Lentidão no portal de vendas,1,2026-02-19,3
+INC000915,2026-09-23,2,3,2,3,6,Erro ao processar pagamento,2,2026-09-24,1
+INC000916,2026-02-21,2,3,2,1,2,Banco de dados indisponível,1,2026-03-08,15
+INC000917,2026-06-19,3,3,2,2,4,Lentidão no portal de vendas,1,2026-06-24,5
+INC000918,2026-05-21,4,3,3,4,3,Timeout na API de autenticação,2,2026-05-21,0
+INC000919,2026-03-03,3,3,1,2,6,Banco de dados indisponível,2,2026-03-07,4
+INC000920,2026-09-23,1,3,1,1,6,Banco de dados indisponível,2,2026-09-23,0
+INC000921,2026-11-16,1,3,3,3,6,Banco de dados indisponível,3,2026-11-16,0
+INC000922,2026-07-03,4,3,1,1,5,Erro ao processar pagamento,2,2026-07-17,14
+INC000923,2026-08-10,3,3,3,1,2,Banco de dados indisponível,1,2026-08-12,2
+INC000924,2026-02-05,2,3,2,1,4,Lentidão no portal de vendas,1,2026-02-16,11
+INC000925,2026-11-06,1,3,3,3,2,Timeout na API de autenticação,1,2026-11-06,0
+INC000926,2026-10-05,1,3,3,3,4,Banco de dados indisponível,1,2026-10-06,1
+INC000927,2026-02-03,2,3,3,1,2,Lentidão no portal de vendas,1,2026-02-16,13
+INC000928,2026-03-30,2,3,1,1,1,Lentidão no portal de vendas,1,2026-04-10,11
+INC000929,2026-04-16,4,3,2,1,6,Banco de dados indisponível,3,2026-04-20,4
+INC000930,2026-02-07,1,3,3,1,1,Lentidão no portal de vendas,2,2026-02-09,2
+INC000931,2026-09-17,1,3,4,1,4,Lentidão no portal de vendas,1,2026-09-20,3
+INC000932,2026-02-08,4,3,3,2,1,Timeout na API de autenticação,2,2026-02-14,6
+INC000933,2026-05-04,1,3,3,3,5,Lentidão no portal de vendas,1,2026-05-04,0
+INC000934,2026-07-30,4,3,4,1,5,Banco de dados indisponível,1,2026-08-04,5
+INC000935,2026-03-15,3,3,2,1,1,Erro ao processar pagamento,2,2026-03-18,3
+INC000936,2026-08-04,2,3,3,1,4,Banco de dados indisponível,2,2026-08-06,2
+INC000937,2026-02-03,4,3,3,2,2,Usuário não consegue acessar o sistema,2,2026-02-08,5
+INC000938,2026-12-13,1,3,2,1,4,Usuário não consegue acessar o sistema,1,2026-12-21,8
+INC000939,2026-09-26,4,3,4,1,4,Usuário não consegue acessar o sistema,1,2026-10-02,6
+INC000940,2026-08-23,1,3,3,2,1,Timeout na API de autenticação,2,2026-08-25,2
+INC000941,2026-02-22,3,3,3,1,3,Usuário não consegue acessar o sistema,1,2026-03-04,10
+INC000942,2026-12-15,2,3,1,3,4,Lentidão no portal de vendas,1,2026-12-17,2
+INC000943,2026-02-20,3,3,3,1,6,Erro ao processar pagamento,1,2026-02-20,0
+INC000944,2026-07-27,2,3,1,4,2,Timeout na API de autenticação,1,2026-07-28,1
+INC000945,2026-09-06,2,3,3,1,6,Timeout na API de autenticação,1,2026-09-07,1
+INC000946,2026-01-21,4,3,2,4,5,Lentidão no portal de vendas,1,2026-01-21,0
+INC000947,2026-01-11,1,3,2,2,5,Usuário não consegue acessar o sistema,1,2026-01-14,3
+INC000948,2026-12-21,1,3,3,2,3,Banco de dados indisponível,3,2026-12-23,2
+INC000949,2026-07-09,3,3,2,4,2,Banco de dados indisponível,2,2026-07-10,1
+INC000950,2026-07-03,4,3,2,4,4,Erro ao processar pagamento,1,2026-07-04,1
+INC000951,2026-09-01,3,3,1,2,1,Usuário não consegue acessar o sistema,2,2026-09-07,6
+INC000952,2025-12-28,4,3,1,1,1,Usuário não consegue acessar o sistema,1,2026-01-08,11
+INC000953,2026-10-03,3,3,4,2,3,Lentidão no portal de vendas,1,2026-10-10,7
+INC000954,2026-03-13,1,3,3,2,3,Lentidão no portal de vendas,1,2026-03-18,5
+INC000955,2026-07-24,4,3,3,1,2,Lentidão no portal de vendas,1,2026-07-27,3
+INC000956,2026-04-11,2,3,3,1,3,Timeout na API de autenticação,2,2026-04-17,6
+INC000957,2026-08-10,4,3,1,2,6,Timeout na API de autenticação,1,2026-08-12,2
+INC000958,2026-06-18,3,3,3,4,6,Usuário não consegue acessar o sistema,2,2026-06-19,1
+INC000959,2026-06-15,1,3,3,1,4,Banco de dados indisponível,1,2026-06-28,13
+INC000960,2026-03-25,2,3,1,1,1,Usuário não consegue acessar o sistema,1,2026-03-27,2
+INC000961,2026-03-09,4,3,1,3,3,Erro ao processar pagamento,3,2026-03-11,2
+INC000962,2026-01-05,2,3,2,2,3,Banco de dados indisponível,1,2026-01-09,4
+INC000963,2026-03-15,2,3,2,1,2,Timeout na API de autenticação,2,2026-03-29,14
+INC000964,2026-08-27,3,3,2,2,5,Lentidão no portal de vendas,2,2026-09-03,7
+INC000965,2026-08-06,4,3,3,1,2,Usuário não consegue acessar o sistema,2,2026-08-19,13
+INC000966,2026-08-16,1,3,1,3,2,Erro ao processar pagamento,3,2026-08-19,3
+INC000967,2026-01-27,1,3,4,3,6,Timeout na API de autenticação,2,2026-01-28,1
+INC000968,2026-06-08,3,3,2,3,1,Usuário não consegue acessar o sistema,1,2026-06-09,1
+INC000969,2026-08-24,4,3,2,1,3,Timeout na API de autenticação,1,2026-08-25,1
+INC000970,2026-05-05,4,3,4,2,1,Lentidão no portal de vendas,1,2026-05-05,0
+INC000971,2026-07-14,4,3,3,1,3,Usuário não consegue acessar o sistema,2,2026-07-25,11
+INC000972,2026-11-15,4,3,1,1,5,Usuário não consegue acessar o sistema,1,2026-11-28,13
+INC000973,2026-07-14,1,3,2,2,6,Timeout na API de autenticação,2,2026-07-21,7
+INC000974,2026-08-12,2,3,4,2,6,Lentidão no portal de vendas,2,2026-08-12,0
+INC000975,2026-02-06,3,3,3,3,3,Lentidão no portal de vendas,3,2026-02-08,2
+INC000976,2026-02-17,2,3,3,2,3,Usuário não consegue acessar o sistema,2,2026-02-20,3
+INC000977,2026-06-27,3,3,4,2,5,Usuário não consegue acessar o sistema,1,2026-06-30,3
+INC000978,2026-02-05,2,3,3,1,6,Lentidão no portal de vendas,3,2026-02-07,2
+INC000979,2026-03-01,2,3,1,1,1,Lentidão no portal de vendas,2,2026-03-06,5
+INC000980,2026-07-15,3,3,2,2,1,Lentidão no portal de vendas,1,2026-07-18,3
+INC000981,2026-08-15,1,3,3,4,2,Timeout na API de autenticação,2,2026-08-15,0
+INC000982,2026-01-18,3,3,4,1,3,Timeout na API de autenticação,1,2026-01-23,5
+INC000983,2026-05-21,2,3,2,2,5,Banco de dados indisponível,1,2026-05-28,7
+INC000984,2026-02-22,3,3,3,1,6,Usuário não consegue acessar o sistema,3,2026-03-09,15
+INC000985,2026-10-15,4,3,3,1,4,Erro ao processar pagamento,1,2026-10-23,8
+INC000986,2026-05-30,1,3,4,1,4,Lentidão no portal de vendas,3,2026-06-11,12
+INC000987,2026-03-16,2,3,3,2,6,Usuário não consegue acessar o sistema,1,2026-03-18,2
+INC000988,2026-02-16,1,3,3,2,4,Timeout na API de autenticação,1,2026-02-16,0
+INC000989,2026-09-13,3,3,3,1,6,Erro ao processar pagamento,1,2026-09-26,13
+INC000990,2026-01-26,3,3,4,1,4,Erro ao processar pagamento,1,2026-02-09,14
+INC000991,2026-12-15,1,3,4,2,2,Timeout na API de autenticação,2,2026-12-19,4
+INC000992,2026-12-12,1,3,1,3,4,Usuário não consegue acessar o sistema,1,2026-12-15,3
+INC000993,2026-05-29,2,3,1,1,4,Timeout na API de autenticação,1,2026-06-01,3
+INC000994,2026-09-22,3,3,3,1,4,Banco de dados indisponível,2,2026-10-05,13
+INC000995,2026-04-01,4,3,4,1,1,Timeout na API de autenticação,3,2026-04-01,0
+INC000996,2026-02-15,2,3,1,3,4,Banco de dados indisponível,1,2026-02-17,2
+INC000997,2026-08-21,4,3,2,1,5,Usuário não consegue acessar o sistema,1,2026-08-27,6
+INC000998,2026-01-12,4,3,3,1,5,Erro ao processar pagamento,3,2026-01-14,2
+INC000999,2026-07-31,2,3,4,1,1,Timeout na API de autenticação,1,2026-08-14,14
+INC001000,2026-01-10,4,3,4,1,4,Lentidão no portal de vendas,1,2026-01-24,14
