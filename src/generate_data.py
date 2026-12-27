@@ -25,7 +25,10 @@ def gerar_status():
          "Em espera"
     ]
 
-    return random.choice(lista_status)
+    pesos = [15,10,70,5]
+
+    status = random.choices(lista_status, weights=pesos)
+    return status[0]
 
 def gerar_categoria():
 
