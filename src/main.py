@@ -1,5 +1,5 @@
 from generate_data import gerar_incidentes
-from validate_data import validar_dados_incidente
+from validate_data import validar_dados_incidente, validacoes
 from transform_data import transformar_incidente, transformar_incidentes, tabela_sistemas, tabela_categoria, tabela_severidade, tabela_prioridade, tabela_responsavel, tabela_status
 from database import conectar_banco, criar_tabela_incidentes, inserir_incidentes, inserir_dimensao, criar_dimensao
 import logging
@@ -16,6 +16,9 @@ def separar_validos_invalidos(incidentes):
             incidentes_validos.append(incidente)
         else:
             incidentes_invalidos.append(incidente)
+            for campo, funcao in validacoes.items():
+                if not funcao(incidente):
+                    logging.warning(f"{incidente['id_incidente']}: campo inválido: {campo}")
 
     return incidentes_validos, incidentes_invalidos
 

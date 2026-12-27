@@ -86,7 +86,7 @@ def validar_responsavel(responsavel):
 # Campo opcional: aceita None
 def validar_descricao(descricao):
 
-    if descricao is not None and descricao not in ("Usuário não consegue acessar o sistema","Erro ao processar pagamento","Banco de dados indisponível","Timeout na API de autenticação","Lentidão no poral de vendas"):
+    if descricao is not None and descricao not in ("Usuário não consegue acessar o sistema","Erro ao processar pagamento","Banco de dados indisponível","Timeout na API de autenticação","Lentidão no portal de vendas"):
         return False
 
     return True
@@ -140,7 +140,19 @@ def validar_dados_incidente(incidente):
 
     return True
 
-    
-
-
-
+validacoes = {
+    "id_incidente": lambda inc: validar_id(inc["id_incidente"]),
+    "data_abertura": lambda inc: validar_data_abertura(inc["data_abertura"]),
+    "sistema": lambda inc: validar_sistema(inc["sistema"]),
+    "status": lambda inc: validar_status(inc["status"]),
+    "data_fechamento": lambda inc: validar_data_fechamento(
+                        inc["data_abertura"],
+                        inc["data_fechamento"],
+                        inc["status"]
+                    ),
+    "categoria": lambda inc: validar_categoria(inc["categoria"]),
+    "severidade": lambda inc: validar_severidade(inc["severidade"]),
+    "responsavel": lambda inc: validar_responsavel(inc["responsavel"]),
+    "descricao": lambda inc: validar_descricao(inc["descricao"]),
+    "prioridade": lambda inc: validar_prioridade(inc["prioridade"])
+}
