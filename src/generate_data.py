@@ -94,7 +94,7 @@ def gerar_prioridade():
 
 def gerar_data_abertura():
 
-    aleatorio = random.randint(1,30)
+    aleatorio = random.randint(1,365)
     hoje = datetime.now().date()
     data = hoje - timedelta(days=aleatorio)
     return data    
@@ -103,7 +103,8 @@ def gerar_data_fechamento(data_abertura, status):
 
     hoje = datetime.now().date()
     dias_disponiveis = (hoje - data_abertura).days
-    aleatorio = random.randint(0,dias_disponiveis)
+    teto = min(15,dias_disponiveis )
+    aleatorio = random.randint(0, teto)
 
     if status in ("Em andamento","Aberto","Em espera"):
           data_fechamento = None

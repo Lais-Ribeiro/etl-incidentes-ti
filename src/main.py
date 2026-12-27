@@ -35,7 +35,7 @@ if __name__ == "__main__":
     format="%(asctime)s - %(levelname)s - %(message)s"
     )
     
-    transformados, invalidos, totais = executar_pipeline(15)
+    transformados, invalidos, totais = executar_pipeline(1000)
     print(f'Total de incidentes: {len(totais)}')
     print(f'Total de incidentes Válidos: {len(transformados)}')
     print(f'Total de incidentes Iválidos: {len(invalidos)}')
