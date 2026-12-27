@@ -16,7 +16,14 @@ def gerar_sistema():
 
     return random.choice(lista_sistemas)
 
-def gerar_status():
+def gerar_status(data_abertura):
+
+    hoje = datetime.now().date()
+    dias_aberto = (hoje - data_abertura).days
+
+    if dias_aberto > 30:
+        status = "Resolvido"
+        return status
 
     lista_status = [
          "Em andamento",
@@ -122,7 +129,7 @@ def gerar_incidente(numero_incidente):
     data_abertura = gerar_data_abertura()
     id_incidente = f"INC{numero_incidente:06d}"
     sistema = gerar_sistema()
-    status = gerar_status()
+    status = gerar_status(data_abertura)
     data_fechamento = gerar_data_fechamento(data_abertura, status)
     categoria = gerar_categoria()
     severidade = gerar_severidade()
