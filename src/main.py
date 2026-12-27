@@ -1,6 +1,6 @@
 from generate_data import gerar_incidentes
 from validate_data import validar_dados_incidente
-from transform_data import transformar_incidente, transformar_incidentes, tabela_sistemas, tabela_categoria
+from transform_data import transformar_incidente, transformar_incidentes, tabela_sistemas, tabela_categoria, tabela_severidade, tabela_prioridade, tabela_responsavel, tabela_status
 from database import conectar_banco, criar_tabela_incidentes, inserir_incidentes, inserir_dimensao, criar_dimensao
 import logging
 
@@ -45,21 +45,38 @@ if __name__ == "__main__":
 
     # Criar tabela incidentes
     criar_tabela_incidentes(conexao, cursor)
-
     # Inserir dados na tabela incidentes
     inserir_incidentes(conexao, cursor, transformados)
 
     # Criar tabela sistema
     criar_dimensao(conexao, cursor, "sistemas", "sistema", "id_sistema")
-
     # Inserir dados na tabela sistema 
     inserir_dimensao(conexao, cursor, "sistemas", "sistema", "id_sistema", tabela_sistemas)
 
     # Criar tabela categorias
     criar_dimensao(conexao, cursor, "categorias", "categoria", "id_categoria")
-
     # Inserir dados na tabela categorias 
     inserir_dimensao(conexao, cursor, "categorias", "categoria", "id_categoria", tabela_categoria)
+
+    # Criar tabela severidades
+    criar_dimensao(conexao, cursor, "severidades", "severidade", "id_severidade")
+    # Inserir dados na tabela severidades 
+    inserir_dimensao(conexao, cursor, "severidades", "severidade", "id_severidade", tabela_severidade)
+
+    # Criar tabela prioridades
+    criar_dimensao(conexao, cursor, "prioridades", "prioridade", "id_prioridade")
+    # Inserir dados na tabela prioridades
+    inserir_dimensao(conexao, cursor, "prioridades", "prioridade", "id_prioridade", tabela_prioridade)
+
+    # Criar tabela responsaveis
+    criar_dimensao(conexao, cursor, "responsaveis", "responsavel", "id_responsavel")
+    # Inserir dados na tabela responsaveis
+    inserir_dimensao(conexao, cursor, "responsaveis", "responsavel", "id_responsavel", tabela_responsavel)
+
+    # Criar tabela status
+    criar_dimensao(conexao, cursor, "status", "status", "id_status")
+    # Inserir dados na tabela status
+    inserir_dimensao(conexao, cursor, "status", "status", "id_status", tabela_status)
 
     # Fechar
     conexao.close()
