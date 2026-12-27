@@ -109,11 +109,12 @@ def gerar_data_abertura():
     data = hoje - timedelta(days=aleatorio)
     return data    
 
-def gerar_data_fechamento(data_abertura, status):
+def gerar_data_fechamento(data_abertura, status, severidade):
 
+    limites = {"Crítica": 1, "Alta": 3, "Média": 7, "Baixa": 15}
     hoje = datetime.now().date()
     dias_disponiveis = (hoje - data_abertura).days
-    teto = min(15,dias_disponiveis )
+    teto = min(limites[severidade],dias_disponiveis )
     aleatorio = random.randint(0, teto)
 
     if status in ("Em andamento","Aberto","Em espera"):
@@ -130,9 +131,9 @@ def gerar_incidente(numero_incidente):
     id_incidente = f"INC{numero_incidente:06d}"
     sistema = gerar_sistema()
     status = gerar_status(data_abertura)
-    data_fechamento = gerar_data_fechamento(data_abertura, status)
-    categoria = gerar_categoria()
     severidade = gerar_severidade()
+    data_fechamento = gerar_data_fechamento(data_abertura, status, severidade)
+    categoria = gerar_categoria()
     resposnavel = gerar_responsavel()
     descricao = gerar_descricao()
     prioridade = gerar_prioridade()
