@@ -82,7 +82,7 @@ def gerar_descricao():
         "Erro ao processar pagamento",
         "Banco de dados indisponível",
         "Timeout na API de autenticação",
-        "Lentidão no poral de vendas"
+        "Lentidão no portal de vendas"
     ]
 
     descricao = random.choice(lista_descricao)
