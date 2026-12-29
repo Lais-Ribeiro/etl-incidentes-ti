@@ -1,0 +1,26 @@
+{
+  "name": "Gestao de Incidentes",
+  "dataColors": ["#0F7C86", "#0C2B3D", "#B97708", "#D1452B", "#5C7280", "#9CC7CB", "#2E8B57", "#7A5C99"],
+  "good": "#0F7C86", "neutral": "#B97708", "bad": "#D1452B",
+  "minimum": "#E2F0F1", "center": "#7FB3B9", "maximum": "#0F6C78",
+  "background": "#FFFFFF", "foreground": "#0C2B3D", "tableAccent": "#0F7C86",
+  "textClasses": {
+    "label": {"fontFace": "Segoe UI", "fontSize": 12, "color": "#5C7280"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 30, "color": "#0C2B3D"},
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 15, "color": "#0C2B3D"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#5C7280"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "background": [{"show": false}],
+      "border": [{"show": false}],
+      "dropShadow": [{"show": false}],
+      "title": [{"show": false}],
+      "subTitle": [{"show": false}]
+    }},
+    "slicer": {"*": {
+      "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+      "border": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "radius": 10}]
+    }}
+  }
+}
